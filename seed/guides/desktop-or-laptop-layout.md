@@ -7,3 +7,5 @@ Some commands are identical in both layouts. Others change. For Say All, JAWS us
 For reading the current line, JAWS uses Insert+Up Arrow or CapsLock+I, and NVDA uses NVDA+Up Arrow or NVDA+L.
 
 Quick navigation letters such as H, T and B are the same in both layouts, because they do not depend on the modifier key.
+
+In JAWS, a command that uses Insert on the desktop layout usually uses CapsLock on the laptop layout, for example Insert+F7 and CapsLock+F7 for the links list. Some laptop keys are different altogether because CapsLock plus a letter is already taken: the JAWS window is Insert+J on the desktop and CapsLock+Ctrl+Shift+J on a laptop, and moving to the next table cell is Alt+Shift+Period on a laptop.

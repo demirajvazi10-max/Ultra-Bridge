@@ -1,0 +1,5 @@
+exit-screen-reader/nvda/both: official NVDA+Q replaces NVDA+Q, then Enter
+next-heading-level/nvda/both: official 1 to 9 replaces 1 to 6
+list-landmarks/jaws/desktop: official Insert+Ctrl+R replaces Insert+Ctrl+Semicolon
+exit-forms-mode/nvda/both: official Escape replaces NVDA+Space
+switch-touch-cursor/nvda/both: official NVDA+Ctrl+Alt+T replaces No key needed

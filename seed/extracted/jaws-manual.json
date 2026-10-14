@@ -1,0 +1,2640 @@
+{
+ "product": "JAWS",
+ "version": "2026",
+ "source": "Keystrokes.txt",
+ "rows": [
+  {
+   "heading": "",
+   "keys": [
+    "The JAWS Help System Includes Detailed Information About Using The Internet. In Your Browser, Press And Hold INSERT And Press F1. Once JAWS Help Is Open, Press F6 To Move To The Help Topic Window."
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Alt+Left Arrow",
+    "Backspace"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Alt+Right Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+A"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Shift+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+F9"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+F7"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+F6"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+F3"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "F3",
+    "Shift+F3"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+Ctrl+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Ctrl+Windows+Equals"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Ctrl+Windows+Dash"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+Space, then X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Insert+X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+T"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Alt+Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+Shift+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+9"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+W",
+    "Ctrl+F4"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Alt+F4"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+Alt+F4"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tabbed Browsing Quick Keys",
+   "keys": [
+    "Ctrl+Shift+Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "A"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "B"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "C"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "D"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "E"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "F"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "G"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "H"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "I"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "J"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "K"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "L"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "M"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "N"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "O"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "P"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Q"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "R"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "S"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "T"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "U"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "V"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Z"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Apostrophe"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Dash"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Slash"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Semicolon"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Shift+Period"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Navigation Quick Keys",
+   "keys": [
+    "Shift+Comma"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Numpad Plus"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+F5"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+Ctrl+Home"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "F"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Shift+F"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+Ctrl+End"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "A"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Shift+A"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+Ctrl+A"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "B"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Shift+B"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+Ctrl+B"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "C"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Shift+C"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+Ctrl+C"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "E"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Shift+E"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+Ctrl+E"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Shift+X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Forms",
+   "keys": [
+    "Insert+Ctrl+X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Insert+Space, then T, then Question Mark"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "T"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Shift+T"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "F8"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Alt+Windows+Down Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Alt+Windows+Up Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Windows+Comma",
+    "Windows+Numpad 5"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Alt+Windows+Right Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Alt+Windows+Left Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Windows+Period"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Ctrl+Alt+Right Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Ctrl+Alt+Left Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Ctrl+Alt+Down Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Ctrl+Alt+Up Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Ctrl+Windows+J"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Tables",
+   "keys": [
+    "Ctrl+Shift+Windows+J"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "PlaceMarkers",
+   "keys": [
+    "Ctrl+Windows+K"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "PlaceMarkers",
+   "keys": [
+    "Ctrl+Shift+K"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "PlaceMarkers",
+   "keys": [
+    "K",
+    "Shift+K"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "PlaceMarkers",
+   "keys": [
+    "Alt+Windows+K"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "PlaceMarkers",
+   "keys": [
+    "Insert+Space, then M"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "S"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "Shift+S"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "D"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "Shift+D"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "Shift+Period"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "Shift+Comma"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "F8"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "Insert+Shift+F1"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "Insert+Ctrl+Shift+F1"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Elements",
+   "keys": [
+    "Insert+Ctrl+Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Numpad 5"
+   ],
+   "laptopKeys": [
+    "CapsLock+Comma"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Numpad 5"
+   ],
+   "laptopKeys": [
+    "CapsLock+Comma"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Left Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+M"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Right Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+Period"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Numpad 5"
+   ],
+   "laptopKeys": [
+    "CapsLock+K"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Numpad 5"
+   ],
+   "laptopKeys": [
+    "CapsLock+K"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Left Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+J"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Right Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+L"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Up Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+I"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Up Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+I"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Up Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+U"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Down Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+O"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Alt+Numpad 5"
+   ],
+   "laptopKeys": [
+    "CapsLock+H"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Alt+Numpad Minus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Y"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Alt+Numpad Plus"
+   ],
+   "laptopKeys": [
+    "CapsLock+N"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Numpad 5"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+I"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Up Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+U"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Down Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+O"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Home"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+J"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Page Up"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+L"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Down Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+A"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Left Arrow"
+   ],
+   "laptopKeys": [
+    "Left Arrow"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Right Arrow"
+   ],
+   "laptopKeys": [
+    "Right Arrow"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+5"
+   ],
+   "laptopKeys": [
+    "CapsLock+5"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Page Up"
+   ],
+   "laptopKeys": [
+    "Page Up"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Page Down"
+   ],
+   "laptopKeys": [
+    "Page Down"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Alt+Page Up"
+   ],
+   "laptopKeys": [
+    "Ctrl+Alt+Page Up"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Alt+Page Down"
+   ],
+   "laptopKeys": [
+    "Ctrl+Alt+Page Down"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Alt+Windows+Page Up"
+   ],
+   "laptopKeys": [
+    "Ctrl+Alt+Windows+Page Up"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Alt+Windows+Page Down"
+   ],
+   "laptopKeys": [
+    "Ctrl+Alt+Windows+Page Down"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Ctrl+Down Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+Down Arrow"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Ctrl+Shift+Down Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+Shift+Down Arrow"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Space, then S"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then S"
+   ]
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Insert+Space, then Shift+S"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then Shift+S"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Ctrl"
+   ],
+   "laptopKeys": [
+    "Ctrl"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+F"
+   ],
+   "laptopKeys": [
+    "CapsLock+F"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+T"
+   ],
+   "laptopKeys": [
+    "CapsLock+T"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+Tab"
+   ],
+   "laptopKeys": [
+    "CapsLock+Tab"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+Ctrl+F"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+F"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+F3"
+   ],
+   "laptopKeys": [
+    "CapsLock+F3"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+Shift+F3"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+F3"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+End"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+Y"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+Page Down"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+N"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+Shift+Down Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+A"
+   ]
+  },
+  {
+   "heading": "Informational",
+   "keys": [
+    "Insert+Ctrl+V"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+V"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Numpad Plus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Semicolon"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Numpad Minus"
+   ],
+   "laptopKeys": [
+    "CapsLock+P"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Shift+Numpad Plus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+Semicolon"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Insert+Numpad Plus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Apostrophe"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Insert+Numpad Minus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Left Bracket"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Numpad Slash"
+   ],
+   "laptopKeys": [
+    "CapsLock+8"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Numpad Star"
+   ],
+   "laptopKeys": [
+    "CapsLock+9"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Insert+Ctrl+Numpad Slash"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+8"
+   ]
+  },
+  {
+   "heading": "For Cursors and Mouse",
+   "keys": [
+    "Insert+R"
+   ],
+   "laptopKeys": [
+    "CapsLock+R"
+   ]
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Insert+E"
+   ],
+   "laptopKeys": [
+    "CapsLock+E"
+   ]
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Insert+B"
+   ],
+   "laptopKeys": [
+    "CapsLock+B"
+   ]
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Insert+C"
+   ],
+   "laptopKeys": [
+    "CapsLock+C"
+   ]
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Shift+Numpad 5"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+Comma"
+   ]
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Alt+Down Arrow"
+   ],
+   "laptopKeys": [
+    "Alt+Down Arrow"
+   ]
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Alt+Up Arrow"
+   ],
+   "laptopKeys": [
+    "Alt+Up Arrow"
+   ]
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Insert+Tab"
+   ],
+   "laptopKeys": [
+    "CapsLock+Tab"
+   ]
+  },
+  {
+   "heading": "For Help",
+   "keys": [
+    "Insert+Space, then J"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then J"
+   ]
+  },
+  {
+   "heading": "For Help",
+   "keys": [
+    "Insert+F1"
+   ],
+   "laptopKeys": [
+    "CapsLock+F1"
+   ]
+  },
+  {
+   "heading": "For Help",
+   "keys": [
+    "Insert+1"
+   ],
+   "laptopKeys": [
+    "CapsLock+1"
+   ]
+  },
+  {
+   "heading": "For Help",
+   "keys": [
+    "Insert+F1"
+   ],
+   "laptopKeys": [
+    "CapsLock+F1"
+   ]
+  },
+  {
+   "heading": "For Help",
+   "keys": [
+    "Insert+H"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+Shift+H"
+   ]
+  },
+  {
+   "heading": "For Help",
+   "keys": [
+    "Insert+W"
+   ],
+   "laptopKeys": [
+    "CapsLock+W"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+J"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+Shift+J"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Escape"
+   ],
+   "laptopKeys": [
+    "CapsLock+Escape"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+V"
+   ],
+   "laptopKeys": [
+    "CapsLock+V"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+F2"
+   ],
+   "laptopKeys": [
+    "CapsLock+F2"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+F4"
+   ],
+   "laptopKeys": [
+    "CapsLock+F4"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+F10"
+   ],
+   "laptopKeys": [
+    "CapsLock+F10"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+F11"
+   ],
+   "laptopKeys": [
+    "CapsLock+F11"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+F12"
+   ],
+   "laptopKeys": [
+    "CapsLock+F12"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+G"
+   ],
+   "laptopKeys": [
+    "CapsLock+G"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Ctrl+G"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+G"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+3"
+   ],
+   "laptopKeys": [
+    "CapsLock+3"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Alt+W"
+   ],
+   "laptopKeys": [
+    "CapsLock+Alt+W"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Shift+V"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+V"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Alt+S"
+   ],
+   "laptopKeys": [
+    "CapsLock+Alt+S"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Ctrl+Windows+L"
+   ],
+   "laptopKeys": [
+    "Ctrl+Windows+L"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Ctrl+S"
+   ],
+   "laptopKeys": [
+    "CapsLock+Ctrl+S"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Windows+C"
+   ],
+   "laptopKeys": [
+    "CapsLock+Windows+C"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Space, then H"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then H"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Space, then D"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then D"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Space, then Z"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then Z"
+   ]
+  },
+  {
+   "heading": "Miscellaneous",
+   "keys": [
+    "Insert+Space, then F11"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then F11"
+   ]
+  },
+  {
+   "heading": "For Frames",
+   "keys": [
+    "Ctrl+Shift+Left Bracket"
+   ],
+   "laptopKeys": [
+    "Ctrl+Shift+Left Bracket"
+   ]
+  },
+  {
+   "heading": "For Frames",
+   "keys": [
+    "Ctrl+Shift+Right Bracket"
+   ],
+   "laptopKeys": [
+    "Ctrl+Shift+Right Bracket"
+   ]
+  },
+  {
+   "heading": "For Frames",
+   "keys": [
+    "Ctrl+Shift+Left Bracket"
+   ],
+   "laptopKeys": [
+    "Ctrl+Shift+Left Bracket"
+   ]
+  },
+  {
+   "heading": "For JAWS Tandem",
+   "keys": [
+    "Insert+Alt+T"
+   ],
+   "laptopKeys": [
+    "Insert+Alt+T"
+   ]
+  },
+  {
+   "heading": "For JAWS Tandem",
+   "keys": [
+    "Insert+Alt+Tab"
+   ],
+   "laptopKeys": [
+    "Insert+Alt+Tab"
+   ]
+  },
+  {
+   "heading": "For JAWS Tandem",
+   "keys": [
+    "Insert+Ctrl+Shift+V"
+   ],
+   "laptopKeys": [
+    "Insert+Ctrl+Shift+V"
+   ]
+  },
+  {
+   "heading": "For Research It",
+   "keys": [
+    "Insert+Space, then R"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then R"
+   ]
+  },
+  {
+   "heading": "For Research It",
+   "keys": [
+    "Insert+Windows+R"
+   ],
+   "laptopKeys": [
+    "CapsLock+Windows+R"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then A"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then A"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then F"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then F"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then R"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then R"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then D"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then D"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then W"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then W"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then S"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then S"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then C"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then C"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then Q"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then Q"
+   ]
+  },
+  {
+   "heading": "For Convenient OCR",
+   "keys": [
+    "Insert+Space, then O, then Question Mark"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then O, then Question Mark"
+   ]
+  },
+  {
+   "heading": "For Picture Smart",
+   "keys": [
+    "Insert+Space, then P, then A"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then P, then A"
+   ]
+  },
+  {
+   "heading": "For Picture Smart",
+   "keys": [
+    "Insert+Space, then P, then F"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then P, then F"
+   ]
+  },
+  {
+   "heading": "For Picture Smart",
+   "keys": [
+    "Insert+Space, then P, then B"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then P, then B"
+   ]
+  },
+  {
+   "heading": "For Picture Smart",
+   "keys": [
+    "Insert+Space, then P, then C"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then P, then C"
+   ]
+  },
+  {
+   "heading": "For Picture Smart",
+   "keys": [
+    "Insert+Space, then P, then Question Mark"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then P, then Question Mark"
+   ]
+  },
+  {
+   "heading": "For Mouse Echo",
+   "keys": [
+    "Insert+Space, then E, then O"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then E, then O"
+   ]
+  },
+  {
+   "heading": "For Mouse Echo",
+   "keys": [
+    "Insert+Space, then E, then C"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then E, then C"
+   ]
+  },
+  {
+   "heading": "For Mouse Echo",
+   "keys": [
+    "Insert+Space, then E, then W"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then E, then W"
+   ]
+  },
+  {
+   "heading": "For Mouse Echo",
+   "keys": [
+    "Insert+Space, then E, then L"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then E, then L"
+   ]
+  },
+  {
+   "heading": "For Mouse Echo",
+   "keys": [
+    "Insert+Space, then E, then P"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then E, then P"
+   ]
+  },
+  {
+   "heading": "For Mouse Echo",
+   "keys": [
+    "Insert+Space, then E, then Question Mark"
+   ],
+   "laptopKeys": [
+    "CapsLock+Space, then E, then Question Mark"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Shift+Numpad Plus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+Semicolon"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Right Arrow",
+    "Tab"
+   ],
+   "laptopKeys": [
+    "Right Arrow",
+    "Tab"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Left Arrow",
+    "Shift+Tab"
+   ],
+   "laptopKeys": [
+    "Left Arrow",
+    "Shift+Tab"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Down Arrow"
+   ],
+   "laptopKeys": [
+    "Down Arrow"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Up Arrow"
+   ],
+   "laptopKeys": [
+    "Up Arrow"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Page Up",
+    "Page Down"
+   ],
+   "laptopKeys": [
+    "Page Up",
+    "Page Down"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Ctrl+Home"
+   ],
+   "laptopKeys": [
+    "Ctrl+Home"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Ctrl+End"
+   ],
+   "laptopKeys": [
+    "Ctrl+End"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Insert+Up Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+I"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Insert+Down Arrow"
+   ],
+   "laptopKeys": [
+    "CapsLock+Down Arrow"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Insert+Numpad Plus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Apostrophe"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Insert+Shift+Numpad Plus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+Apostrophe"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Insert+Shift+Numpad Minus"
+   ],
+   "laptopKeys": [
+    "CapsLock+Shift+Left Bracket"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Numpad Slash",
+    "Insert+Enter"
+   ],
+   "laptopKeys": [
+    "CapsLock+Enter"
+   ]
+  },
+  {
+   "heading": "For Touch Cursor",
+   "keys": [
+    "Numpad Star"
+   ],
+   "laptopKeys": [
+    "CapsLock+A"
+   ]
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "F1"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows",
+    "Ctrl+Escape"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+A"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+B"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+E"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+I"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+M"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+R"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+S",
+    "Windows+Q"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+T"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+U"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Windows+X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Alt+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "General",
+   "keys": [
+    "Alt+F4"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Alt+Space"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Alt"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Escape"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Alt"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Alt+Dash"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Ctrl+F4"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Windows and Menus",
+   "keys": [
+    "Applications",
+    "Shift+F10"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Shift+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Ctrl+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Ctrl+Shift+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Space",
+    "Ctrl+Space"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Dialog Boxes",
+   "keys": [
+    "Space"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Left Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Right Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Left Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Right Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Home"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "End"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Up Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Down Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Page Up"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Page Down"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+Home"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Reading Text",
+   "keys": [
+    "Ctrl+End"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+C"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+V"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Insert+Windows+X",
+    "CapsLock+Windows+X"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Insert+Space, then C",
+    "CapsLock+Space, then C"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+Z"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Delete"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Backspace"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Shift+Left Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Shift+Right Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+Shift+Left Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+Shift+Right Arrow"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Shift+Home"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Shift+End"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+Shift+Home"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+Shift+End"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For Editing Text",
+   "keys": [
+    "Ctrl+A"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Delete"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "F2"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Alt+Enter"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "F5"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Tab",
+    "Shift+Tab"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Backspace"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Touch Navigation"
+   ],
+   "laptopKeys": [
+    "Text Reading"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Speak The Character At The Current Location While Exploring,"
+   ],
+   "laptopKeys": [
+    "Speak The Character At The Current Location While Exploring,"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Speak The Word At The Current Location While Exploring,"
+   ],
+   "laptopKeys": [
+    "Speak The Word At The Current Location While Exploring,"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Next",
+    "Prior Element"
+   ],
+   "laptopKeys": [
+    "Next",
+    "Prior Character"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Next",
+    "Prior Element"
+   ],
+   "laptopKeys": [
+    "Next",
+    "Prior Line"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Cycle Forward"
+   ],
+   "laptopKeys": [
+    "Next",
+    "Prior Word"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Say Current Element"
+   ],
+   "laptopKeys": [
+    "Prior Paragraph"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Say All"
+   ],
+   "laptopKeys": [
+    "Next Paragraph"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Select",
+    "Clear An Item In A List"
+   ],
+   "laptopKeys": [
+    "Toggle Text Selection"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Speak Selected Text"
+   ],
+   "laptopKeys": [
+    "Speak Selected Text"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Performs A TAB",
+    "Shift+Tab"
+   ],
+   "laptopKeys": [
+    "End"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Cycle Between Application Panes Similar To Pressing F6",
+    "Shift+F6"
+   ],
+   "laptopKeys": [
+    "Beginning",
+    "End Of Text Area"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "First",
+    "Last Element"
+   ],
+   "laptopKeys": [
+    "Move Up",
+    "Down A Page",
+    "Screen"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Dash"
+   ],
+   "laptopKeys": [
+    "Say All"
+   ]
+  },
+  {
+   "heading": "For File Explorer",
+   "keys": [
+    "Toggles Windows Touch Keyboard On/Off"
+   ],
+   "laptopKeys": [
+    "Toggles Windows Touch Keyboard On/Off"
+   ]
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Escape"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Close Application"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Toggle Text Review Window For Elements With Text Names That Do Not Support Standard Cursor Navigation, Such As Buttons And List Items"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Silence Speech"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Set Next Gesture Mode"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Set Prior Gesture Mode"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Toggle Speech On/Off"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Gesture Practice Mode, Similar To Keyboard Help"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "JAWS Manager Dialog Box"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "JAWS Window"
+   ],
+   "laptopKeys": []
+  },
+  {
+   "heading": "Gestures for General Windows and JAWS Commands",
+   "keys": [
+    "Shut Down JAWS"
+   ],
+   "laptopKeys": []
+  }
+ ]
+}

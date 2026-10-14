@@ -24,7 +24,26 @@ export const command = defineType({
       to: [{type: 'action'}],
       validation: (r) => r.required(),
     }),
-    defineField({name: 'keys', type: 'string', validation: (r) => r.required()}),
+    defineField({
+      name: 'keys',
+      type: 'string',
+      description:
+        'The key to learn first. Modifiers first (Insert, CapsLock or NVDA, then Ctrl, Alt, Shift, Windows); layered keys as "Insert+Space, then P, then C".',
+      validation: (r) => r.required(),
+    }),
+    defineField({
+      name: 'alternateKeys',
+      title: 'Alternate keys',
+      type: 'array',
+      of: [{type: 'string'}],
+      description: 'Other keys that do the same, the key for the opposite direction, and variants such as Shift for more detail.',
+    }),
+    defineField({
+      name: 'officialName',
+      title: 'Official name',
+      type: 'string',
+      description: 'The name the screen reader itself uses for this command (JAWS key map or NVDA Quick Reference).',
+    }),
     defineField({
       name: 'layout',
       type: 'string',

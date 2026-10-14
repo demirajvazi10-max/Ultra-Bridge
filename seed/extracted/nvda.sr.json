@@ -1,0 +1,2982 @@
+{
+ "product": "NVDA",
+ "version": "2026.2",
+ "language": "sr",
+ "commands": [
+  {
+   "id": "BasicNVDACommands#1",
+   "name": "Pokreće ili restartuje NVDA",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "Ctrl+Alt+N"
+   ],
+   "laptop": [
+    "Ctrl+Alt+N"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#2",
+   "name": "Zaustavi govor",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "Kontrol"
+   ],
+   "laptop": [
+    "Kontrol"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#3",
+   "name": "Pauziraj govor",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "ŠIft"
+   ],
+   "laptop": [
+    "ŠIft"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#4",
+   "name": "Ponovi poslednju izgovorenu informaciju",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "NVDA+X"
+   ],
+   "laptop": [
+    "NVDA+X"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#5",
+   "name": "NVDA meni",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "NVDA+N"
+   ],
+   "laptop": [
+    "NVDA+N"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#6",
+   "name": "Uključuje i isključuje pomoć za unos",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "NVDA+1"
+   ],
+   "laptop": [
+    "NVDA+1"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#7",
+   "name": "Izlaz iz NVDA",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "NVDA+Q"
+   ],
+   "laptop": [
+    "NVDA+Q"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#8",
+   "name": "Ignoriši sledeći taster",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "NVDA+F2"
+   ],
+   "laptop": [
+    "NVDA+F2"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BasicNVDACommands#9",
+   "name": "Uključuje i isključuje režim spavanja za trenutnu aplikaciju",
+   "section": "Korišćenje NVDA-a > Osnovne NVDA komande",
+   "desktop": [
+    "NVDA+šIft+S"
+   ],
+   "laptop": [
+    "NVDA+šIft+Z"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReportingSystemInformation#1",
+   "name": "Prijavi datum/vreme",
+   "section": "Korišćenje NVDA-a > Prijavljivanje sistemskih informacija",
+   "desktop": [
+    "NVDA+F12"
+   ],
+   "laptop": [
+    "NVDA+F12"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ReportingSystemInformation#2",
+   "name": "Prijavi stanje baterije",
+   "section": "Korišćenje NVDA-a > Prijavljivanje sistemskih informacija",
+   "desktop": [
+    "NVDA+šIft+B"
+   ],
+   "laptop": [
+    "NVDA+šIft+B"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ReportingSystemInformation#3",
+   "name": "Prijavi tekst privremene memorije",
+   "section": "Korišćenje NVDA-a > Prijavljivanje sistemskih informacija",
+   "desktop": [
+    "NVDA+C"
+   ],
+   "laptop": [
+    "NVDA+C"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SpeechModes#1",
+   "name": "Kruži kroz režime govora",
+   "section": "Korišćenje NVDA-a > Režimi govora",
+   "desktop": [
+    "NVDA+S"
+   ],
+   "laptop": [
+    "NVDA+S"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemFocus#1",
+   "name": "Prijavi trenutni fokus",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim fokusom",
+   "desktop": [
+    "NVDA+Tab"
+   ],
+   "laptop": [
+    "NVDA+Tab"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemFocus#2",
+   "name": "Prijavi naslov",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim fokusom",
+   "desktop": [
+    "NVDA+T"
+   ],
+   "laptop": [
+    "NVDA+T"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemFocus#3",
+   "name": "Čitaj aktivan prozor",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim fokusom",
+   "desktop": [
+    "NVDA+B"
+   ],
+   "laptop": [
+    "NVDA+B"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemFocus#4",
+   "name": "Prijavi statusnu traku",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim fokusom",
+   "desktop": [
+    "NVDA+End"
+   ],
+   "laptop": [
+    "NVDA+ŠIft+End"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemFocus#5",
+   "name": "Prijavi tastersku prečicu",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim fokusom",
+   "desktop": [
+    "šIft+NumeričKo2"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+šIft+Period"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#1",
+   "name": "Neprekidno čitanje",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+Strelica Dole"
+   ],
+   "laptop": [
+    "NVDA+A"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#2",
+   "name": "Pročitaj trenutni red",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+Strelica Gore"
+   ],
+   "laptop": [
+    "NVDA+L"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#3",
+   "name": "Pročitaj trenutni izbor teksta",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+šIft+Strelica Gore"
+   ],
+   "laptop": [
+    "NVDA+šIft+S"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#4",
+   "name": "Prijavi formatiranje teksta",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+F"
+   ],
+   "laptop": [
+    "NVDA+F"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#5",
+   "name": "Prijavi jezik",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#6",
+   "name": "Prijavi odredište linka",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+K"
+   ],
+   "laptop": [
+    "NVDA+K"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#7",
+   "name": "Prijavi lokaciju kursora",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+NumeričKi Taster Za Brisanje"
+   ],
+   "laptop": [
+    "NVDA+Taster Za Brisanje"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#8",
+   "name": "Sledeća rečenica",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Strelica Dole"
+   ],
+   "laptop": [
+    "Alt+Strelica Dole"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#9",
+   "name": "Prethodna rečenica",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Strelica Gore"
+   ],
+   "laptop": [
+    "Alt+Strelica Gore"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SystemCaret#11",
+   "name": "Pomeri na prethodnu kolonu",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+Strelica Levo"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Levo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#12",
+   "name": "Pomeri na sledeću kolonu",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+Strelica Desno"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Desno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#13",
+   "name": "Pomeri na prethodni red",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+Strelica Gore"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Gore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#14",
+   "name": "Pomeri na sledeći red",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+Strelica Dole"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Dole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#15",
+   "name": "Pomeri na prvu kolonu",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+Home"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Home"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#16",
+   "name": "Pomeri na poslednju kolonu",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+End"
+   ],
+   "laptop": [
+    "Alt+Kontrol+End"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#17",
+   "name": "Pomeri na prvi red",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+Page Up"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Page Up"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#18",
+   "name": "Pomeri na poslednji red",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "Alt+Kontrol+Page Down"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Page Down"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#19",
+   "name": "Neprekidno čitanje kolone",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+Alt+Kontrol+StrelicaDole"
+   ],
+   "laptop": [
+    "NVDA+Alt+Kontrol+StrelicaDole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#20",
+   "name": "Neprekidno čitanje reda",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+Alt+Kontrol+StrelicaDesno"
+   ],
+   "laptop": [
+    "NVDA+Alt+Kontrol+StrelicaDesno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#21",
+   "name": "Pročitaj celu kolonu",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+Alt+Kontrol+StrelicaGore"
+   ],
+   "laptop": [
+    "NVDA+Alt+Kontrol+StrelicaGore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SystemCaret#22",
+   "name": "Pročitaj ceo red",
+   "section": "Navigacija sa NVDA-om > Navigacija sa sistemskim kursorom",
+   "desktop": [
+    "NVDA+Alt+Kontrol+StrelicaLevo"
+   ],
+   "laptop": [
+    "NVDA+Alt+Kontrol+StrelicaLevo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ObjectNavigation#1",
+   "name": "Prijavi trenutni objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKo5"
+   ],
+   "laptop": [
+    "NVDA+šIft+O"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#2",
+   "name": "Premesti se na sadržani objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKo8"
+   ],
+   "laptop": [
+    "NVDA+šIft+Strelica Gore"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#3",
+   "name": "Premesti se na prethodni objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKo4"
+   ],
+   "laptop": [
+    "NVDA+šIft+Strelica Levo"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#4",
+   "name": "Premesti se na prethodni objekat u ravnom prikazu",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKo9"
+   ],
+   "laptop": [
+    "NVDA+šIft+Left Bracket"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#5",
+   "name": "Premesti se na sledeći objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKo6"
+   ],
+   "laptop": [
+    "NVDA+šIft+Strelica Desno"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#6",
+   "name": "Premesti se na sledeći objekat u ravnom prikazu",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKo3"
+   ],
+   "laptop": [
+    "NVDA+šIft+Right Bracket"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#7",
+   "name": "Premesti se na prvi sadržan objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKo2"
+   ],
+   "laptop": [
+    "NVDA+šIft+Strelica Dole"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#8",
+   "name": "Premesti se na fokusiran objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKi Minus"
+   ],
+   "laptop": [
+    "NVDA+Taster Za Brisanje Unazad"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#9",
+   "name": "Aktiviraj trenutni navigacioni objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKi Enter"
+   ],
+   "laptop": [
+    "NVDA+Enter"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#10",
+   "name": "Premesti sistemski fokus ili kursor na poziciju pregleda",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+šIft+NumeričKi Minus"
+   ],
+   "laptop": [
+    "NVDA+šIft+Taster Za Brisanje Unazad"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#11",
+   "name": "Prijavi lokaciju kursora",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "NVDA+NumeričKi Taster Za Brisanje"
+   ],
+   "laptop": [
+    "NVDA+Taster Za Brisanje"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectNavigation#12",
+   "name": "Pomera pregledni kursor na statusnu traku",
+   "section": "Navigacija sa NVDA-om > Navigacija objekata",
+   "desktop": [
+    "Nema Komande"
+   ],
+   "laptop": [
+    "Nema Komande"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#1",
+   "name": "Premesti na prvi red pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "ŠIft+NumeričKo7"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+Home"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#2",
+   "name": "Premesti na prethodni red pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo7"
+   ],
+   "laptop": [
+    "NVDA+Strelica Gore"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#3",
+   "name": "Prijavi trenutni red pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "Numpad 8"
+   ],
+   "laptop": [
+    "NVDA+šIft+Period"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#4",
+   "name": "Prebaci se na sledeći red pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo9"
+   ],
+   "laptop": [
+    "NVDA+Strelica Dole"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#5",
+   "name": "Premesti se na poslednji red pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "ŠIft+NumeričKo9"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+End"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#6",
+   "name": "Premesti se na prethodnu reč pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo4"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+Strelica Levo"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#7",
+   "name": "Prijavi trenutnu reč pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo5"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+Period"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#8",
+   "name": "Premesti se na sledeću reč pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo6"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+Strelica Desno"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#9",
+   "name": "Premesti se na početak reda u pregledu",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "ŠIft+NumeričKo1"
+   ],
+   "laptop": [
+    "NVDA+Home"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#10",
+   "name": "Premesti se na prethodni znak pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo1"
+   ],
+   "laptop": [
+    "NVDA+Strelica Levo"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#11",
+   "name": "Prijavi trenutni znak pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo2"
+   ],
+   "laptop": [
+    "NVDA+Period"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#12",
+   "name": "Premesti se na sledeći znak pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKo3"
+   ],
+   "laptop": [
+    "NVDA+Strelica Desno"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#13",
+   "name": "Premesti se na kraj reda pregleda",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "ŠIft+NumeričKo3"
+   ],
+   "laptop": [
+    "NVDA+End"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#14",
+   "name": "Premesti se na prethodnu stranicu u pregledu",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+Page Up"
+   ],
+   "laptop": [
+    "NVDA+šIft+Page Up"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#15",
+   "name": "Premesti se na sledeću stranicu u pregledu",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+Page Down"
+   ],
+   "laptop": [
+    "NVDA+šIft+Page Down"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#16",
+   "name": "Pomeri se na početak izbora pregledom",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+Alt+Home"
+   ],
+   "laptop": [
+    "NVDA+Alt+Home"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#17",
+   "name": "Pomeri se na kraj izbora pregledom",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+Alt+End"
+   ],
+   "laptop": [
+    "NVDA+Alt+End"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#18",
+   "name": "Neprekidno čitanje u pregledu",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NumeričKi Plus"
+   ],
+   "laptop": [
+    "NVDA+šIft+A"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#19",
+   "name": "Izaberi a zatim kopiraj iz preglednog kursora",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+F9"
+   ],
+   "laptop": [
+    "NVDA+F9"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#20",
+   "name": "Izaberi a zatim kopiraj pregledni kursor",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+F10"
+   ],
+   "laptop": [
+    "NVDA+F10"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#21",
+   "name": "Pomeri se na označen početak za kopiranje u pregledu",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+šIft+F9"
+   ],
+   "laptop": [
+    "NVDA+šIft+F9"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#22",
+   "name": "Prijavi formatiranje teksta",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "NVDA+šIft+F"
+   ],
+   "laptop": [
+    "NVDA+šIft+F"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewingText#23",
+   "name": "Prijavi zamenu za trenutni simbol",
+   "section": "Navigacija sa NVDA-om > Pregled teksta",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewModes#1",
+   "name": "Prebaci se na sledeći režim pregleda",
+   "section": "Navigacija sa NVDA-om > Režimi pregleda",
+   "desktop": [
+    "NVDA+NumeričKo7"
+   ],
+   "laptop": [
+    "NVDA+Page Up"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewModes#2",
+   "name": "Prebaci se na prethodni režim pregleda",
+   "section": "Navigacija sa NVDA-om > Režimi pregleda",
+   "desktop": [
+    "NVDA+NumeričKo1"
+   ],
+   "laptop": [
+    "NVDA+Page Down"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#1",
+   "name": "Klik levog tastera miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "NumeričKo Podeljeno"
+   ],
+   "laptop": [
+    "NVDA+Left Bracket"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#2",
+   "name": "Zaključavanje levog tastera miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "ŠIft+NumeričKo Podeljeno"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+Left Bracket"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#3",
+   "name": "Desni klik miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "NumeričKo Puta"
+   ],
+   "laptop": [
+    "NVDA+Right Bracket"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#4",
+   "name": "Zaključavanje desnog tastera miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "ŠIft+NumeričKo Puta"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+Right Bracket"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#5",
+   "name": "Pomeri točkić gore na poziciji miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#6",
+   "name": "Pomeri točkić miša dole na trenutnoj poziciji miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#7",
+   "name": "Pomeri točkić miša levo na trenutnoj poziciji miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#8",
+   "name": "Pomeri točkić miša desno na trenutnoj poziciji miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#9",
+   "name": "Prebaci miš na trenutni navigacioni objekat",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "NVDA+NumeričKo Podeljeno"
+   ],
+   "laptop": [
+    "NVDA+šIft+M"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#10",
+   "name": "Navigacija do objekta ispod miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "NVDA+NumeričKo Puta"
+   ],
+   "laptop": [
+    "NVDA+šIft+N"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "NavigatingWithTheMouse#11",
+   "name": "Uključuje ili isključuje zvučne koordinate miša",
+   "section": "Navigacija sa NVDA-om > Navigacija sa mišem",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BrowseMode#1",
+   "name": "Prebacivanje režima",
+   "section": "Režim pretraživanja",
+   "desktop": [
+    "NVDA+Razmak"
+   ],
+   "laptop": [
+    "NVDA+Razmak"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "BrowseMode#2",
+   "name": "Izlaz iz režima fokusiranja",
+   "section": "Režim pretraživanja",
+   "desktop": [
+    "Escape"
+   ],
+   "laptop": [
+    "Escape"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "BrowseMode#3",
+   "name": "Osvežava dokument režima pretraživanja",
+   "section": "Režim pretraživanja",
+   "desktop": [
+    "NVDA+F5"
+   ],
+   "laptop": [
+    "NVDA+F5"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "BrowseMode#4",
+   "name": "Pronađi",
+   "section": "Režim pretraživanja",
+   "desktop": [
+    "NVDA+Ctrl+F"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+F"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "BrowseMode#5",
+   "name": "Pronađi sledeće",
+   "section": "Režim pretraživanja",
+   "desktop": [
+    "NVDA+F3"
+   ],
+   "laptop": [
+    "NVDA+F3"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "BrowseMode#6",
+   "name": "Pronađi prethodno",
+   "section": "Režim pretraživanja",
+   "desktop": [
+    "NVDA+šIft+F3"
+   ],
+   "laptop": [
+    "NVDA+šIft+F3"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SingleLetterNavigation#2",
+   "name": "Next Naslov",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "H"
+   ],
+   "laptop": [
+    "H"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#3",
+   "name": "Next Lista",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "L"
+   ],
+   "laptop": [
+    "L"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#4",
+   "name": "Next Stavka liste",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "I"
+   ],
+   "laptop": [
+    "I"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#5",
+   "name": "Next Tabela",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "T"
+   ],
+   "laptop": [
+    "T"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#6",
+   "name": "Next link",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "K"
+   ],
+   "laptop": [
+    "K"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#7",
+   "name": "Next Tekst koji nije link",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "N"
+   ],
+   "laptop": [
+    "N"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#8",
+   "name": "Next Polje unosa",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "F"
+   ],
+   "laptop": [
+    "F"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#9",
+   "name": "Next Neposećen link",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "U"
+   ],
+   "laptop": [
+    "U"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#10",
+   "name": "Next Posećen link",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "V"
+   ],
+   "laptop": [
+    "V"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#11",
+   "name": "Next Polje za unos teksta",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "E"
+   ],
+   "laptop": [
+    "E"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#12",
+   "name": "Next Dugme",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "B"
+   ],
+   "laptop": [
+    "B"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#13",
+   "name": "Next Izborno polje",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "X"
+   ],
+   "laptop": [
+    "X"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#14",
+   "name": "Next Izborni okvir",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "C"
+   ],
+   "laptop": [
+    "C"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#15",
+   "name": "Next radio dugme",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "R"
+   ],
+   "laptop": [
+    "R"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#16",
+   "name": "Next Citat",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "Q"
+   ],
+   "laptop": [
+    "Q"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#17",
+   "name": "Next separator",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "S"
+   ],
+   "laptop": [
+    "S"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#18",
+   "name": "Next Okvir",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "M"
+   ],
+   "laptop": [
+    "M"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#19",
+   "name": "Next Slika",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "G"
+   ],
+   "laptop": [
+    "G"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#20",
+   "name": "Next Region",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "D"
+   ],
+   "laptop": [
+    "D"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#21",
+   "name": "Next Umetnuti objekat (audio i video playeri, aplikacije, dijalozi, etc.)",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "O"
+   ],
+   "laptop": [
+    "O"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#23",
+   "name": "Next Napomena (komentar, revizija autora, i tako dalje.)",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "A"
+   ],
+   "laptop": [
+    "A"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#24",
+   "name": "Next Pasus teksta",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "P"
+   ],
+   "laptop": [
+    "P"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#25",
+   "name": "Next Greška u pravopisu",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "W"
+   ],
+   "laptop": [
+    "W"
+   ],
+   "separateLayouts": false,
+   "letter": true
+  },
+  {
+   "id": "SingleLetterNavigation#27",
+   "name": "Pomeri se na početak sadržaja",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "ŠIft+Zarez"
+   ],
+   "laptop": [
+    "ŠIft+Zarez"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SingleLetterNavigation#28",
+   "name": "Pomeri se na kraj sadržaja",
+   "section": "Režim pretraživanja > Navigacija jednim slovom",
+   "desktop": [
+    "Zarez"
+   ],
+   "laptop": [
+    "Zarez"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "pokreti-na-ekranu-u-rezimu-pretrazivanja#1",
+   "name": "Izaberi narednu vrstu elementa",
+   "section": "Režim pretraživanja > Navigacija jednim slovom > Navigacija režima pretraživanja na ekranu osetljivom na dodir > Pokreti na ekranu u režimu pretraživanja",
+   "desktop": [
+    "PrevlačEnje Dole"
+   ],
+   "laptop": [
+    "PrevlačEnje Dole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "pokreti-na-ekranu-u-rezimu-pretrazivanja#2",
+   "name": "Izaberi prethodnu vrstu elementa",
+   "section": "Režim pretraživanja > Navigacija jednim slovom > Navigacija režima pretraživanja na ekranu osetljivom na dodir > Pokreti na ekranu u režimu pretraživanja",
+   "desktop": [
+    "PrevlačEnje Gore"
+   ],
+   "laptop": [
+    "PrevlačEnje Gore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "pokreti-na-ekranu-u-rezimu-pretrazivanja#3",
+   "name": "Prebaci se na naredni element",
+   "section": "Režim pretraživanja > Navigacija jednim slovom > Navigacija režima pretraživanja na ekranu osetljivom na dodir > Pokreti na ekranu u režimu pretraživanja",
+   "desktop": [
+    "PrevlačEnje Desno"
+   ],
+   "laptop": [
+    "PrevlačEnje Desno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "pokreti-na-ekranu-u-rezimu-pretrazivanja#4",
+   "name": "Prebaci se na prethodni element",
+   "section": "Režim pretraživanja > Navigacija jednim slovom > Navigacija režima pretraživanja na ekranu osetljivom na dodir > Pokreti na ekranu u režimu pretraživanja",
+   "desktop": [
+    "PrevlačEnje Levo"
+   ],
+   "laptop": [
+    "PrevlačEnje Levo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ElementsList#1",
+   "name": "Lista elemenata u režimu pretraživanja",
+   "section": "Režim pretraživanja > Lista elemenata",
+   "desktop": [
+    "NVDA+F7"
+   ],
+   "laptop": [
+    "NVDA+F7"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SearchingForText#1",
+   "name": "Pretraži tekst",
+   "section": "Režim pretraživanja > Pretraga teksta",
+   "desktop": [
+    "NVDA+Kontrol+F"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+F"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SearchingForText#2",
+   "name": "Pronađi sledeće",
+   "section": "Režim pretraživanja > Pretraga teksta",
+   "desktop": [
+    "NVDA+F3"
+   ],
+   "laptop": [
+    "NVDA+F3"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SearchingForText#3",
+   "name": "Pronađi prethodni",
+   "section": "Režim pretraživanja > Pretraga teksta",
+   "desktop": [
+    "NVDA+šIft+F3"
+   ],
+   "laptop": [
+    "NVDA+šIft+F3"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ImbeddedObjects#1",
+   "name": "Premesti se na sadržan dokument režima pretraživanja",
+   "section": "Režim pretraživanja > Umetnuti objekti",
+   "desktop": [
+    "NVDA+Kontrol+Razmak"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+Razmak"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "NativeSelectionMode#1",
+   "name": "Uključuje ili isključuje režim ugrađenog izbora",
+   "section": "Režim pretraživanja > Režim ugrađenog izbora",
+   "desktop": [
+    "NVDA+šIft+F10"
+   ],
+   "laptop": [
+    "NVDA+šIft+F10"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "InteractiveNavigation#1",
+   "name": "Interakcija sa matematičkim sadržajem",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija",
+   "desktop": [
+    "NVDA+Alt+M"
+   ],
+   "laptop": [
+    "NVDA+Alt+M"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#1",
+   "name": "Pređi na prethodni",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Strelica Levo"
+   ],
+   "laptop": [
+    "Strelica Levo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#2",
+   "name": "Pređi na prethodnu ćeliju u tabeli, ili prethodnu cifru ako ste u stubnoj matematici",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Alt+Kontrol+Strelica Levo Ili Kontrol+Strelica Levo"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Levo Ili Kontrol+Strelica Levo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#3",
+   "name": "Pročitaj prethodno",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "ŠIft+Strelica Levo"
+   ],
+   "laptop": [
+    "ŠIft+Strelica Levo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#4",
+   "name": "Opiši prethodno",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+šIft+Strelica Levo"
+   ],
+   "laptop": [
+    "Kontrol+šIft+Strelica Levo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#5",
+   "name": "Pređi na naredno",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Strelica Desno"
+   ],
+   "laptop": [
+    "Strelica Desno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#6",
+   "name": "Pređi na narednu ćeliju u tabeli, ili narednu cifru ako ste u stupnoj matematici",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Alt+Kontrol+Strelica Desno Ili Kontrol+Strelica Desno"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Desno Ili Kontrol+Strelica Desno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#7",
+   "name": "Pročitaj sledeće",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "ŠIft+Strelica Desno"
+   ],
+   "laptop": [
+    "ŠIft+Strelica Desno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#8",
+   "name": "Opiši sledeće",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+šIft+Strelica Desno"
+   ],
+   "laptop": [
+    "Kontrol+šIft+Strelica Desno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#9",
+   "name": "Umanji",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Strelica Gore"
+   ],
+   "laptop": [
+    "Strelica Gore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#10",
+   "name": "Pređi na ćeliju iznad u tabeli, ili cifru iznad u stupnoj matematici",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Alt+Kontrol+Strelica Gore Ili Kontrol+Strelica Gore"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Gore Ili Kontrol+Strelica Gore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#11",
+   "name": "Promeni režim navigacije na viši nivo (poboljšani, pojednostavljen ili po znakovima i rečima)",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "ŠIft+Strelica Gore"
+   ],
+   "laptop": [
+    "ŠIft+Strelica Gore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#12",
+   "name": "Umanji do kraja",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+šIft+Strelica Gore"
+   ],
+   "laptop": [
+    "Kontrol+šIft+Strelica Gore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#13",
+   "name": "Uvećaj",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Strelica Dole"
+   ],
+   "laptop": [
+    "Strelica Dole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#14",
+   "name": "Pređi na ćeliju ispod u tabeli, ili cifru ispod u stupnoj matematici",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Alt+Kontrol+Strelica Dole Ili Kontrol+Strelica Dole"
+   ],
+   "laptop": [
+    "Alt+Kontrol+Strelica Dole Ili Kontrol+Strelica Dole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#15",
+   "name": "Promeni režim navigacije na manji nivo (poboljšan, pojednostavljen ili po znakovima)",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "ŠIft+Strelica Dole"
+   ],
+   "laptop": [
+    "ŠIft+Strelica Dole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#16",
+   "name": "Uvećaj do kraja",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+šIft+Strelica Dole"
+   ],
+   "laptop": [
+    "Kontrol+šIft+Strelica Dole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#17",
+   "name": "Gde se nalazim",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Enter"
+   ],
+   "laptop": [
+    "Enter"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#18",
+   "name": "Gde se globalno nalazim",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+Enter"
+   ],
+   "laptop": [
+    "Kontrol+Enter"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#19",
+   "name": "Skoči na marker",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "1 Do 0"
+   ],
+   "laptop": [
+    "1 Do 0"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#20",
+   "name": "Postavi marker",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+1 Do Control+0"
+   ],
+   "laptop": [
+    "Kontrol+1 Do Control+0"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#21",
+   "name": "Pročitaj marker",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "ŠIft+1 Do šIft+0"
+   ],
+   "laptop": [
+    "ŠIft+1 Do šIft+0"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#22",
+   "name": "Opiši marker",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+šIft+1 Do Kontrol+šIft+0"
+   ],
+   "laptop": [
+    "Kontrol+šIft+1 Do Kontrol+šIft+0"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#23",
+   "name": "Pročitaj trenutno",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Razmak"
+   ],
+   "laptop": [
+    "Razmak"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#24",
+   "name": "Pročitaj trenutnu ćeliju",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+Razmak"
+   ],
+   "laptop": [
+    "Kontrol+Razmak"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#25",
+   "name": "Promeni \"režim govora\" između čitanja i opisivanja",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "ŠIft+Razmak"
+   ],
+   "laptop": [
+    "ŠIft+Razmak"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#26",
+   "name": "Opiši trenutno",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+šIft+Razmak"
+   ],
+   "laptop": [
+    "Kontrol+šIft+Razmak"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#27",
+   "name": "Pomeri se na početak izraza",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Home"
+   ],
+   "laptop": [
+    "Home"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#28",
+   "name": "Pomeri se na početak reda",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+Home"
+   ],
+   "laptop": [
+    "Kontrol+Home"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#29",
+   "name": "Pomeri se na početak kolone u tabeli, ili do cifre na vrhu u stupnoj matematici",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "šIft+Home"
+   ],
+   "laptop": [
+    "šIft+Home"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#30",
+   "name": "Pomeri se na kraj izraza",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "End"
+   ],
+   "laptop": [
+    "End"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#31",
+   "name": "Pomeri se na kraj reda",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Kontrol+End"
+   ],
+   "laptop": [
+    "Kontrol+End"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#32",
+   "name": "Pomeri se na kraj kolone u tabeli, ili do cifre na dnu u stupnoj matematici",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "ŠIft+End"
+   ],
+   "laptop": [
+    "ŠIft+End"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MathNavigationModes#33",
+   "name": "Vrati se nazad na poslednju poziciju",
+   "section": "Čitanje matematičkog sadržaja > Interaktivna navigacija > Režimi navigacije",
+   "desktop": [
+    "Backspace"
+   ],
+   "laptop": [
+    "Backspace"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "VisionScreenCurtain#1",
+   "name": "Menja stanje zatamnjivanja ekrana",
+   "section": "Vid > Zatamnjivanje ekrana",
+   "desktop": [
+    "NVDA+Kontrol+Escape"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+Escape"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "VisionScreenCurtain#2",
+   "name": "Prijavljuje stanje zatamnjivanja ekrana",
+   "section": "Vid > Zatamnjivanje ekrana",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#1",
+   "name": "Uključuje ili isključuje lupu",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+šIft+W"
+   ],
+   "laptop": [
+    "NVDA+šIft+W"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#2",
+   "name": "Povećava nivo lupe",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+šIft+Plus Ili Jednako"
+   ],
+   "laptop": [
+    "NVDA+šIft+Plus Ili Jednako"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#3",
+   "name": "Smanjuje nivo lupe",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+šIft+Apostrof Ili Minus"
+   ],
+   "laptop": [
+    "NVDA+šIft+Apostrof Ili Minus"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#4",
+   "name": "Kruži kroz filtere boja",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+šIft+I"
+   ],
+   "laptop": [
+    "NVDA+šIft+I"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#5",
+   "name": "Menja režim praćenja",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#6",
+   "name": "Prikazuje pregled celog ekrana",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+ŠIft+L"
+   ],
+   "laptop": [
+    "NVDA+ŠIft+L"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#7",
+   "name": "Pomeri levo",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+StrelicaLevo"
+   ],
+   "laptop": [
+    "NVDA+Alt+StrelicaLevo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#8",
+   "name": "Pomeri desno",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+StrelicaDesno"
+   ],
+   "laptop": [
+    "NVDA+Alt+StrelicaDesno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#9",
+   "name": "Pomeri gore",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+StrelicaGore"
+   ],
+   "laptop": [
+    "NVDA+Alt+StrelicaGore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#10",
+   "name": "Pomeri dole",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+StrelicaDole"
+   ],
+   "laptop": [
+    "NVDA+Alt+StrelicaDole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#11",
+   "name": "Pomeri na levu ivicu",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+ŠIft+StrelicaLevo"
+   ],
+   "laptop": [
+    "NVDA+Alt+ŠIft+StrelicaLevo"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#12",
+   "name": "Pomeri na desnu ivicu",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+ŠIft+StrelicaDesno"
+   ],
+   "laptop": [
+    "NVDA+Alt+ŠIft+StrelicaDesno"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#13",
+   "name": "Pomeri na gornju ivicu",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+ŠIft+StrelicaGore"
+   ],
+   "laptop": [
+    "NVDA+Alt+ŠIft+StrelicaGore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierCommands#14",
+   "name": "Pomeri na donju ivicu",
+   "section": "Lupa > Komande lupe",
+   "desktop": [
+    "NVDA+Alt+ŠIft+StrelicaDole"
+   ],
+   "laptop": [
+    "NVDA+Alt+ŠIft+StrelicaDole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "WordAutomaticColumnAndRowHeaderReading#1",
+   "name": "Set column headers",
+   "section": "Posebne karakteristike za aplikacije > Microsoft Word > Automatsko čitanje zaglavlja kolona i redova",
+   "desktop": [
+    "NVDA+Shift+C"
+   ],
+   "laptop": [
+    "NVDA+Shift+C"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "WordAutomaticColumnAndRowHeaderReading#2",
+   "name": "Postavi zaglavlja redova",
+   "section": "Posebne karakteristike za aplikacije > Microsoft Word > Automatsko čitanje zaglavlja kolona i redova",
+   "desktop": [
+    "NVDA+šIft+R"
+   ],
+   "laptop": [
+    "NVDA+šIft+R"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ExcelAutomaticColumnAndRowHeaderReading#1",
+   "name": "Postavi zaglavlja kolone",
+   "section": "Posebne karakteristike za aplikacije > Microsoft Excel > Automatsko čitanje zaglavlja redova i kolona",
+   "desktop": [
+    "NVDA+šIft+C"
+   ],
+   "laptop": [
+    "NVDA+šIft+C"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ExcelAutomaticColumnAndRowHeaderReading#2",
+   "name": "Postavi zaglavlja redova",
+   "section": "Posebne karakteristike za aplikacije > Microsoft Excel > Automatsko čitanje zaglavlja redova i kolona",
+   "desktop": [
+    "NVDA+šIft+R"
+   ],
+   "laptop": [
+    "NVDA+šIft+R"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MicrosoftPowerPoint#1",
+   "name": "Uključi i isključi čitanje napomena za predavača",
+   "section": "Posebne karakteristike za aplikacije > Microsoft PowerPoint",
+   "desktop": [
+    "Kontrol+šIft+S"
+   ],
+   "laptop": [
+    "Kontrol+šIft+S"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Foobar2000#1",
+   "name": "Prijavi preostalo vreme",
+   "section": "Posebne karakteristike za aplikacije > foobar2000",
+   "desktop": [
+    "Kontrol+šIft+R"
+   ],
+   "laptop": [
+    "Kontrol+šIft+R"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Foobar2000#2",
+   "name": "Prijavi proteklo vreme",
+   "section": "Posebne karakteristike za aplikacije > foobar2000",
+   "desktop": [
+    "Kontrol+ŠIft+E"
+   ],
+   "laptop": [
+    "Kontrol+ŠIft+E"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Foobar2000#3",
+   "name": "Prijavi trajanje zapisa",
+   "section": "Posebne karakteristike za aplikacije > foobar2000",
+   "desktop": [
+    "Kontrol+šIft+T"
+   ],
+   "laptop": [
+    "Kontrol+šIft+T"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MirandaIM#1",
+   "name": "Prijavi jednu od poslednjih poruka",
+   "section": "Posebne karakteristike za aplikacije > Miranda IM",
+   "desktop": [
+    "NVDA+Kontrol+1-4"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+1-4"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Poedit#1",
+   "name": "Prijavi napomene za prevodioce",
+   "section": "Posebne karakteristike za aplikacije > Poedit",
+   "desktop": [
+    "Kontrol+šIft+A"
+   ],
+   "laptop": [
+    "Kontrol+šIft+A"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Poedit#2",
+   "name": "Prijavi komentar",
+   "section": "Posebne karakteristike za aplikacije > Poedit",
+   "desktop": [
+    "Kontrol+šIft+C"
+   ],
+   "laptop": [
+    "Kontrol+šIft+C"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Poedit#3",
+   "name": "Prijavi stari izvorni tekst",
+   "section": "Posebne karakteristike za aplikacije > Poedit",
+   "desktop": [
+    "Kontrol+šIft+O"
+   ],
+   "laptop": [
+    "Kontrol+šIft+O"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Poedit#4",
+   "name": "Prijavi upozorenje za prevod",
+   "section": "Posebne karakteristike za aplikacije > Poedit",
+   "desktop": [
+    "Kontrol+šIft+W"
+   ],
+   "laptop": [
+    "Kontrol+šIft+W"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Azardi#2",
+   "name": "Enter",
+   "section": "Posebne karakteristike za aplikacije > Azardi",
+   "desktop": [
+    "Enter"
+   ],
+   "laptop": [
+    "Enter"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "Azardi#3",
+   "name": "Kontekstni meni",
+   "section": "Posebne karakteristike za aplikacije > Azardi",
+   "desktop": [
+    "Aplikacioni Taster"
+   ],
+   "laptop": [
+    "Aplikacioni Taster"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "WinConsole#2",
+   "name": "Pomeri gore",
+   "section": "Posebne karakteristike za aplikacije > Windows konzola",
+   "desktop": [
+    "Kontrol+StrelicaGore"
+   ],
+   "laptop": [
+    "Kontrol+StrelicaGore"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "WinConsole#3",
+   "name": "Pomeri dole",
+   "section": "Posebne karakteristike za aplikacije > Windows konzola",
+   "desktop": [
+    "Kontrol+StrelicaDole"
+   ],
+   "laptop": [
+    "Kontrol+StrelicaDole"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "WinConsole#4",
+   "name": "Pomeri na početak",
+   "section": "Posebne karakteristike za aplikacije > Windows konzola",
+   "desktop": [
+    "Kontrol+Home"
+   ],
+   "laptop": [
+    "Kontrol+Home"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "WinConsole#5",
+   "name": "Pomeri na kraj",
+   "section": "Posebne karakteristike za aplikacije > Windows konzola",
+   "desktop": [
+    "Kontrol+End"
+   ],
+   "laptop": [
+    "Kontrol+End"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "GeneralSettings#1",
+   "name": "Otvori opšta podešavanja",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Opšta",
+   "desktop": [
+    "NVDA+Kontrol+G"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+G"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SpeechSettings#1",
+   "name": "Otvori podešavanja govora",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Podešavanja govora",
+   "desktop": [
+    "NVDA+Kontrol+V"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+V"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SpeechSettings#2",
+   "name": "Nivo izgovora znakova interpunkcije/simbola",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Podešavanja govora",
+   "desktop": [
+    "NVDA+P"
+   ],
+   "laptop": [
+    "NVDA+P"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SelectSynthesizer#1",
+   "name": "Otvori dijalog za izbor sintetizatora",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Izbor sintetizatora",
+   "desktop": [
+    "NVDA+Kontrol+S"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+S"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#1",
+   "name": "Premesti se na naredno podešavanje govora",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "NVDA+Kontrol+Strelica Desno"
+   ],
+   "laptop": [
+    "NVDA+šIft+Kontrol+Strelica Desno"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#2",
+   "name": "Premesti se na prethodno podešavanje govora",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "NVDA+Kontrol+Strelica Levo"
+   ],
+   "laptop": [
+    "NVDA+šIft+Kontrol+Strelica Levo"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#3",
+   "name": "Povećaj trenutno podešavanje govora",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "NVDA+Kontrol+Strelica Gore"
+   ],
+   "laptop": [
+    "NVDA+šIft+Kontrol+Strelica Gore"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#4",
+   "name": "Povećaj trenutno podešavanje govora većim skokom",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "NVDA+Kontrol+Page Up"
+   ],
+   "laptop": [
+    "NVDA+šIft+Kontrol+Page Up"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#5",
+   "name": "Smanji trenutno podešavanje govora",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "NVDA+Kontrol+Strelica Dole"
+   ],
+   "laptop": [
+    "NVDA+šIft+Kontrol+Strelica Dole"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#6",
+   "name": "Smanji trenutno podešavanje govora većim skokom",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "NVDA+Kontrol+Page Down"
+   ],
+   "laptop": [
+    "NVDA+šIft+Kontrol+Page Down"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#7",
+   "name": "Podešava vrednost trenutnog podešavanja kruga sintetizatora na prvu",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SynthSettingsRing#8",
+   "name": "Podešava poslednju vrednost trenutnog podešavanja sintetizatora",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Krug sintetizatora",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BrailleSettings#1",
+   "name": "Brajev režim",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Brajeva podešavanja",
+   "desktop": [
+    "NVDA+Alt+T"
+   ],
+   "laptop": [
+    "NVDA+Alt+T"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BrailleSettings#2",
+   "name": "Veži brajev red za",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Brajeva podešavanja",
+   "desktop": [
+    "NVDA+Ctrl+T"
+   ],
+   "laptop": [
+    "NVDA+Ctrl+T"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SelectBrailleDisplay#1",
+   "name": "Otvori dijalog za izbor brajevog reda",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Izaberi brajev red",
+   "desktop": [
+    "NVDA+Kontrol+A"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+A"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "AudioSettings#1",
+   "name": "Otvori podešavanja zvuka",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Zvuk",
+   "desktop": [
+    "NVDA+Kontrol+U"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+U"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "AudioSettings#2",
+   "name": "Režim stišavanja pozadinskih zvukova",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Zvuk",
+   "desktop": [
+    "NVDA+šIft+D"
+   ],
+   "laptop": [
+    "NVDA+šIft+D"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SelectSoundSplitMode#1",
+   "name": "Kruži kroz režime razdvajanja zvuka",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Zvuk > Razdvajanje zvuka",
+   "desktop": [
+    "NVDA+Alt+S"
+   ],
+   "laptop": [
+    "NVDA+Alt+S"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "MagnifierSettingsCategory#1",
+   "name": "Otvara podešavanja lupe",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Lupa",
+   "desktop": [
+    "NVDA+Kontrol+W"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+W"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "MagnifierSettingsCategory#2",
+   "name": "Omogući lupu",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Lupa",
+   "desktop": [
+    "NVDA+šIft+W"
+   ],
+   "laptop": [
+    "NVDA+šIft+W"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "MagnifierSettingsCategory#3",
+   "name": "Filter boja",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Lupa",
+   "desktop": [
+    "NVDA+šIft+I"
+   ],
+   "laptop": [
+    "NVDA+šIft+I"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "KeyboardSettings#1",
+   "name": "Otvori podešavanja tastature",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Tastatura",
+   "desktop": [
+    "NVDA+Kontrol+K"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+K"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "KeyboardSettings#2",
+   "name": "Izgovaraj ukucane znakove",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Tastatura",
+   "desktop": [
+    "NVDA+2"
+   ],
+   "laptop": [
+    "NVDA+2"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "KeyboardSettings#3",
+   "name": "Izgovaraj ukucane reči",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Tastatura",
+   "desktop": [
+    "NVDA+3"
+   ],
+   "laptop": [
+    "NVDA+3"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "KeyboardSettings#4",
+   "name": "Izgovaraj komandne tastere",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Tastatura",
+   "desktop": [
+    "NVDA+4"
+   ],
+   "laptop": [
+    "NVDA+4"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "MouseSettings#1",
+   "name": "Otvori podešavanja miša",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Miš",
+   "desktop": [
+    "NVDA+Kontrol+M"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+M"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "MouseSettings#2",
+   "name": "Omogući praćenje miša",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Miš",
+   "desktop": [
+    "NVDA+M"
+   ],
+   "laptop": [
+    "NVDA+M"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewCursorSettings#1",
+   "name": "Prati sistemski fokus",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Pregledni kursor",
+   "desktop": [
+    "NVDA+7"
+   ],
+   "laptop": [
+    "NVDA+7"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ReviewCursorSettings#2",
+   "name": "Prati sistemski kursor",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Pregledni kursor",
+   "desktop": [
+    "NVDA+6"
+   ],
+   "laptop": [
+    "NVDA+6"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectPresentationSettings#1",
+   "name": "Otvori podešavanja predstavljanja objekata",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Predstavljanje objekata",
+   "desktop": [
+    "NVDA+Kontrol+O"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+O"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectPresentationSettings#2",
+   "name": "Informacije o traci napredovanja",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Predstavljanje objekata",
+   "desktop": [
+    "NVDA+U"
+   ],
+   "laptop": [
+    "NVDA+U"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "ObjectPresentationSettings#3",
+   "name": "Obaveštavaj o dinamičkim promenama sadržaja",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Predstavljanje objekata",
+   "desktop": [
+    "NVDA+5"
+   ],
+   "laptop": [
+    "NVDA+5"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BrowseModeSettings#1",
+   "name": "Otvori podešavanja režima pretraživanja",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Režim pretraživanja",
+   "desktop": [
+    "NVDA+Kontrol+B"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+B"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "BrowseModeSettings#2",
+   "name": "Koristi izgled ekrana",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Režim pretraživanja",
+   "desktop": [
+    "NVDA+V"
+   ],
+   "laptop": [
+    "NVDA+V"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "DocumentFormattingSettings#1",
+   "name": "Otvori podešavanja formatiranja dokumenta",
+   "section": "Podešavanje programa NVDA > NVDA podešavanja > Formatiranje dokumenta",
+   "desktop": [
+    "NVDA+Kontrol+D"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+D"
+   ],
+   "separateLayouts": true
+  },
+  {
+   "id": "SavingAndReloading#1",
+   "name": "Čuva podešavanja",
+   "section": "Podešavanje programa NVDA > Чуванје и поновно учитаванје подешаванја",
+   "desktop": [
+    "NVDA+Kontrol+C"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+C"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "SavingAndReloading#2",
+   "name": "Vraća podešavanja",
+   "section": "Podešavanje programa NVDA > Чуванје и поновно учитаванје подешаванја",
+   "desktop": [
+    "NVDA+Kontrol+R"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+R"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#1",
+   "name": "Uspostavi ili prekini daljinsku vezu",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "NVDA+Alt+R"
+   ],
+   "laptop": [
+    "NVDA+Alt+R"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#2",
+   "name": "Prebaci kontrolisanje",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "NVDA+Alt+Tab"
+   ],
+   "laptop": [
+    "NVDA+Alt+Tab"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#3",
+   "name": "Poveži se",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "Nema Komande"
+   ],
+   "laptop": [
+    "Nema Komande"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#4",
+   "name": "Kopiraj link",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "Nema Komande"
+   ],
+   "laptop": [
+    "Nema Komande"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#5",
+   "name": "Prekini vezu",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "Nema Komadne"
+   ],
+   "laptop": [
+    "Nema Komadne"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#6",
+   "name": "Isključi govor udaljenog računara",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "Nema Komande"
+   ],
+   "laptop": [
+    "Nema Komande"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#7",
+   "name": "Pošalji privremenu memoriju",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "Nema Komande"
+   ],
+   "laptop": [
+    "Nema Komande"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "RemoteAccessGestures#8",
+   "name": "Pošalji kontrol+alt+delete",
+   "section": "Daljinski pristup > Kratak opis komandi daljinskog pristupa",
+   "desktop": [
+    "Nema"
+   ],
+   "laptop": [
+    "Nema"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "LogViewer#1",
+   "name": "Otvori pregled dnevnika",
+   "section": "Dodatni alati > Pregled dnevnika",
+   "desktop": [
+    "NVDA+F1"
+   ],
+   "laptop": [
+    "NVDA+F1"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "LogViewer#2",
+   "name": "Kopiraj deo dnevnika u privremenu memoriju",
+   "section": "Dodatni alati > Pregled dnevnika",
+   "desktop": [
+    "NVDA+Kontrol+šIft+F1"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+šIft+F1"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ReloadPlugins#1",
+   "name": "Ponovo učitaj dodatke",
+   "section": "Dodatni alati > Ponovo učitaj dodatke",
+   "desktop": [
+    "NVDA+Kontrol+F3"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+F3"
+   ],
+   "separateLayouts": false
+  },
+  {
+   "id": "ReloadPlugins#2",
+   "name": "Prijavi učitani modul aplikacije i izvršnu datoteku",
+   "section": "Dodatni alati > Ponovo učitaj dodatke",
+   "desktop": [
+    "NVDA+Kontrol+F1"
+   ],
+   "laptop": [
+    "NVDA+Kontrol+F1"
+   ],
+   "separateLayouts": false
+  }
+ ]
+}

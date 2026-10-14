@@ -35,7 +35,7 @@ Check the import:
 npx sanity documents query "count(*[_type=='command'])"
 ```
 
-It should print 127 (or the current number in `seed/build-seed.mjs` output).
+It should print 553 (or the current number in `seed/build-seed.mjs` output).
 
 ## 2. Knowledge Base (guides)
 
@@ -113,11 +113,18 @@ Add the same environment variables in the Vercel project settings and redeploy w
 
 ## Updating data
 
-Edit `seed/data.mjs`, then:
+Hand-written changes go in `seed/data.mjs` (tested keys, concepts, differences, guides) or `seed/catalog.mjs` (which JAWS and NVDA commands form an action). After a new JAWS or NVDA version, refresh the extracted keys first:
+
+```
+seed\extract\update-from-installed.cmd
+```
+
+Otherwise just rebuild. When the schema changed (new fields such as alternateKeys, officialName and gaps), deploy it before importing:
 
 ```
 node seed\build-seed.mjs
 cd studio
+npx sanity schemas deploy
 npx sanity datasets import ..\seed\seed.ndjson -d production --replace
 ```
 

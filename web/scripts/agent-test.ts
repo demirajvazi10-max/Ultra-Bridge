@@ -11,7 +11,11 @@ const questions: [string, RegExp[]][] = [
   ['What is the NVDA equivalent of JAWS Insert+F7?', [/NVDA\+F7/, /Show a list of all links/]],
   ['Which keys do different jobs in JAWS and NVDA?', [/R: in JAWS it means "Jump to the next landmark/, /radio button/, /Q: in JAWS/, /S: in JAWS/]],
   ['Which JAWS commands have no default NVDA equivalent?', [/Search for a command by name/, /Jump to the next article/]],
-  ['Which commands in your data are not fully verified?', [/recalled/, /Insert\+Tab/]],
+  ['Which commands in your data are not fully verified?', [/third-party/, /Pause and resume speech/]],
+  ['What does JAWS Insert+Space, then P, then C do, and is there an NVDA equivalent?', [/Insert\+Space, then P, then C/, /Picture Smart from a Control/, /no key for AI image description/]],
+  ['Is there an NVDA equivalent for JAWS insert space p c?', [/Insert\+Space, then P, then C/]],
+  ['What keys does JAWS use for Picture Smart?', [/Insert\+Space, then P, then Enter/, /Picture Smart the entire screen/]],
+  ['What is the NVDA equivalent of JAWS Insert+F6?', [/Show a list of all headings/, /NVDA\+F7, then Alt\+H/]],
   ['I use JAWS. What should I learn first in NVDA?', [/Numpad 5/, /radio button/]],
 ]
 let failed = 0

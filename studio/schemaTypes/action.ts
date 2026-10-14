@@ -3,13 +3,21 @@ import {defineField, defineType} from 'sanity'
 export const CATEGORIES = [
   'reading',
   'speech',
+  'audio',
   'browse-navigation',
   'element-lists',
   'forms-and-modes',
   'tables',
   'search',
   'system',
+  'settings-and-tools',
   'cursors-and-review',
+  'selection-and-clipboard',
+  'mouse',
+  'ocr-and-images',
+  'vision',
+  'notifications',
+  'math',
 ]
 
 export const action = defineType({
@@ -28,6 +36,23 @@ export const action = defineType({
       validation: (r) => r.required(),
     }),
     defineField({name: 'description', type: 'text', rows: 3}),
+    defineField({
+      name: 'gaps',
+      title: 'When a screen reader has no command',
+      type: 'array',
+      description: 'What to do instead in a screen reader that has no default key for this action.',
+      of: [
+        {
+          type: 'object',
+          name: 'gap',
+          fields: [
+            defineField({name: 'screenReader', type: 'reference', to: [{type: 'screenReader'}], validation: (r) => r.required()}),
+            defineField({name: 'note', type: 'text', rows: 2, validation: (r) => r.required()}),
+          ],
+          preview: {select: {title: 'screenReader.name', subtitle: 'note'}},
+        },
+      ],
+    }),
     defineField({
       name: 'phrases',
       title: 'How people ask for it',

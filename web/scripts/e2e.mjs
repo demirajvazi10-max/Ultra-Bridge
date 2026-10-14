@@ -110,8 +110,15 @@ try {
   check('empty messages returns 400', (await post('{"messages":[]}', '9.9.9.2')).status === 400)
   const long = JSON.stringify({messages: [{id: '1', role: 'user', parts: [{type: 'text', text: 'x'.repeat(1200)}]}]})
   check('over-long message returns 400', (await post(long, '9.9.9.3')).status === 400)
+  // Valid, distinct questions: invalid requests are rejected with 400 before the rate limit runs,
+  // and a repeated question would be answered from the cache.
   let limited = 0
-  for (let i = 0; i < 45; i++) if ((await post('{"messages":[]}', '9.9.9.4')).status === 429) limited++
+  for (let i = 0; i < 45; i++) {
+    const body = JSON.stringify({messages: [{id: String(i), role: 'user', parts: [{type: 'text', text: `rate limit probe ${i}`}]}]})
+    const res = await post(body, '9.9.9.4')
+    if (res.status === 429) limited++
+    await res.body?.cancel()
+  }
   check('rate limit kicks in (429)', limited >= 4, `limited=${limited}`)
 } catch (err) {
   console.error('E2E crashed:', err)

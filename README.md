@@ -22,11 +22,32 @@ That makes these questions answerable with one query each:
 | Question | What the query does |
 | --- | --- |
 | What is the NVDA equivalent of JAWS Insert+F7? | Follows the command to its action and back to the NVDA command. |
-| Which keys do different jobs in JAWS and NVDA? | Finds commands with the same keys but different actions. The data shows R, A, Q, S, D and O. |
+| What does Insert+Space, then P, then C do? | Matches the layered key against keys and alternate keys, and returns what to do in NVDA, which has no key for it. |
+| Which keys do different jobs in JAWS and NVDA? | Finds commands with the same keys but different actions. The data shows A, R, O, Q, S, D, W and K. |
 | Which JAWS commands have no default NVDA equivalent? | Set difference over actions. |
 | Which commands are not fully verified? | Filters on the verification field. |
 
 The queries are in `web/lib/prompt.ts`. They were run against the real dataset before being written down.
+
+## Keys come from the screen readers themselves
+
+Keys are not typed by hand any more. Small scripts in `seed/extract` read the files that the screen readers install, and the build pairs the commands through a hand-written catalog of actions:
+
+- **JAWS 2026 key map** (`Default.JKM` and the browser key maps, with `default.jsd` for command names). This is the file JAWS itself loads, so it is the most exact source there is.
+- **JAWS 2026 keystroke manual** (`Keystrokes.txt`) and the **keystroke tables of the JAWS 2026 help** (`JFW.chm`). A JAWS key that the key map assigns and one of these documents also lists is marked cross-checked.
+- **NVDA 2026.2 Commands Quick Reference** (`keyCommands.html`), in English, with the Serbian translation used for the Serbian names of commands.
+
+`seed/catalog.mjs` says which JAWS script and which NVDA command perform the same action. The dataset now has 268 actions and 553 commands, including all the layered JAWS keystrokes (Picture Smart, Convenient OCR, volume, Face in View and the table layer), element lists, tables, review cursor and object navigation, mouse, OCR, settings and the NVDA magnifier.
+
+Each command keeps the key to learn first in `keys`, and every other key that does the same thing, the key for the opposite direction and variants such as Shift for more detail in `alternateKeys`. Its `officialName` is the name the screen reader uses, so "Picture Smart" can be found by name. When a screen reader has no command for an action, the action's `gaps` say what to do there instead.
+
+To refresh everything after a new JAWS or NVDA version, run this from the repository folder in cmd:
+
+```
+seed\extract\update-from-installed.cmd
+```
+
+`seed/build-report.txt` lists every hand-written key the official data replaced.
 
 ## Two Sanity Context modes
 
@@ -40,12 +61,14 @@ The agent connects to both, drops the duplicate `initial_context` tool, and inli
 Every command has a `verification` value:
 
 - `tested-by-author`: the keys were pressed on a real system.
-- `cross-checked`: two or more sources agree.
-- `first-party`: one document from Freedom Scientific or NV Access.
+- `cross-checked`: two or more sources agree, for JAWS usually the key map plus the Freedom Scientific keystroke manual or help.
+- `first-party`: the JAWS key map or the NVDA Quick Reference alone.
 - `third-party`: one page from someone else, such as Deque University or Penn State.
 - `recalled`: not confirmed in a fetched source. The agent is told to say so and to point to input help.
 
-Sources are documents too, so every answer can cite titles and URLs. Where sources disagree, the disagreement is recorded on the command (for example the JAWS Find keys and the JAWS radio button key).
+Sources are documents too, so every answer can cite titles and URLs. Where sources disagree, the disagreement is recorded on the command. For example, an older third-party page gave Insert+Ctrl+Semicolon for the JAWS regions list; the JAWS 2026 key map gives Insert+Ctrl+R, and the note on the command says so.
+
+Today 297 commands are cross-checked, 244 first-party, 11 tested by the author and 1 third-party. None are recalled.
 
 Run `node seed/print-unverified.mjs` to list everything that still needs a hands-on check. `VERIFY.md` is the checklist.
 
@@ -97,19 +120,23 @@ npm run test:e2e
 ## Layout
 
 ```
-seed/      data.mjs is the source of truth. build-seed.mjs validates references and writes seed.ndjson and guides/.
+seed/      data.mjs: hand-written actions, concepts, differences, guides and tested keys.
+           catalog.mjs: which official JAWS script and NVDA command perform each action.
+           extract/: scripts that read the installed JAWS and NVDA files; extracted/: their output.
+           build-seed.mjs merges all of it, validates references and writes seed.ndjson and guides/.
 studio/    Sanity Studio with the schema (seven document types).
 web/       Next.js app: /api/chat, the agent, the prompt, the interface, and the local mock server.
 ```
 
 ## Data sources and attribution
 
-Key names are facts taken from public documentation and cross-checked as described above. Descriptions and guides are written in original words. Sources: Freedom Scientific JAWS keystrokes and hotkeys pages, the NVDA User Guide and the NVDA wiki page "Switching from JAWS to NVDA" by NV Access, Deque University, and Penn State Accessibility. Ultra Bridge is not affiliated with or endorsed by Freedom Scientific, NV Access, Deque or Penn State. JAWS and NVDA are trademarks of their owners.
+Key names are facts taken from the screen readers' own key maps and documentation and cross-checked as described above. Descriptions and guides are written in original words; the extracted files keep only key names and command names. Sources: the JAWS 2026 key map, keystroke manual and help by Freedom Scientific, the NVDA 2026.2 Commands Quick Reference, the NVDA User Guide and the NVDA wiki page "Switching from JAWS to NVDA" by NV Access, Deque University, and Penn State Accessibility. Ultra Bridge is not affiliated with or endorsed by Freedom Scientific, NV Access, Deque or Penn State. JAWS and NVDA are trademarks of their owners.
 
 ## Limits
 
-- JAWS and NVDA only, and mostly reading, speech and web browsing commands.
-- Command names change between versions. The data was checked against documentation available in September 2026.
+- JAWS and NVDA only, and their default keys. Application scripts for Word, Excel and Outlook are mostly not covered yet, and neither are braille display keys.
+- Keys change between versions. The data matches JAWS 2026 and NVDA 2026.2; run the update script after a new version.
+- Serbian names come from the NVDA translation, so JAWS-only actions do not have Serbian phrases yet.
 - A public demo uses a language model and a rate limit protects it.
 
 ## Licence

@@ -45,6 +45,24 @@ function findToolText(value: unknown): string | undefined {
 
 export function queryFor(question: string): {query: string; kind: string} {
   const q = question.toLowerCase()
+  // Layered JAWS keys: "Insert+Space, then P, then C", "Insert+Space P C", "INSERT+SPACEBAR followed by P".
+  const layered = question.match(/\b(insert|capslock)\s*\+?\s*space(?:bar)?\b[\s,]+(?:then\s+|followed by\s+)?([a-z0-9]+)\b(?:[\s,]+(?:then\s+|and then\s+)?([a-z0-9]{1,5})\b)?/i)
+  if (layered && !/^(do|is|and|in|the|on)$/i.test(layered[2])) {
+    const mod = layered[1].toLowerCase() === 'capslock' ? 'CapsLock' : 'Insert'
+    const step = (s: string) => (s.length === 1 ? s.toUpperCase() : s[0].toUpperCase() + s.slice(1).toLowerCase())
+    const third = layered[3] && !/^(do|does|is|and|in|the|on)$/i.test(layered[3]) ? `, then ${step(layered[3])}` : ''
+    const keys = `${mod}+Space, then ${step(layered[2])}${third}`
+    return {
+      kind: 'layered',
+      query: `*[_type=="command" && screenReader->slug.current=="jaws" && ("${keys}"==keys || "${keys}" in alternateKeys)]{keys, layout, officialName, verification, "action": action->title, "gaps": action->gaps[]{"reader": screenReader->name, note}, "nvda": *[_type=="command" && action._ref==^.action._ref && screenReader->slug.current=="nvda"]{keys, layout, verification}}`,
+    }
+  }
+  if (/picture smart|describe (an |the )?(image|picture|photo|screen)/.test(q)) {
+    return {
+      kind: 'named',
+      query: `*[_type=="command" && screenReader->slug.current=="jaws" && (officialName match "picture smart" || action->title match "describe")]{keys, layout, officialName, "action": action->title}[0...12]`,
+    }
+  }
   const keyMatch = question.match(/\b(?:insert|capslock|jaws)\s*\+\s*([a-z0-9]+)/i)
   if (/collid|different (job|mean)|same key|conflict|mean something else|change meaning/.test(q)) {
     return {
@@ -55,7 +73,7 @@ export function queryFor(question: string): {query: string; kind: string} {
   if (/lack|\bno\b.*\bequivalent|has no|only jaws|doesn.t have|does not have|without/.test(q)) {
     return {
       kind: 'lacks',
-      query: `*[_type=="action" && count(*[_type=="command" && action._ref==^._id && screenReader->slug.current=="jaws"])>0 && count(*[_type=="command" && action._ref==^._id && screenReader->slug.current=="nvda"])==0]{title, "jaws": *[_type=="command" && action._ref==^._id && screenReader->slug.current=="jaws"].keys}`,
+      query: `*[_type=="action" && count(*[_type=="command" && action._ref==^._id && screenReader->slug.current=="jaws"])>0 && count(*[_type=="command" && action._ref==^._id && screenReader->slug.current=="nvda"])==0]{title, "jaws": *[_type=="command" && action._ref==^._id && screenReader->slug.current=="jaws"].keys}[0...25]`,
     }
   }
   if (/verif|trust|recalled|certain|confiden|unsure/.test(q)) {
@@ -68,7 +86,7 @@ export function queryFor(question: string): {query: string; kind: string} {
     const keys = `Insert+${keyMatch[1].toUpperCase()}`
     return {
       kind: 'translate',
-      query: `*[_type=="command" && screenReader->slug.current=="jaws" && keys=="${keys}"]{keys, layout, "action": action->title, "nvda": *[_type=="command" && action._ref==^.action._ref && screenReader->slug.current=="nvda"]{keys, layout, note, verification, "sources": sources[]->{title, url}}}`,
+      query: `*[_type=="command" && screenReader->slug.current=="jaws" && ("${keys}"==keys || "${keys}" in alternateKeys)]{keys, layout, "action": action->title, "nvda": *[_type=="command" && action._ref==^.action._ref && screenReader->slug.current=="nvda"]{keys, layout, note, verification, "sources": sources[]->{title, url}}}`,
     }
   }
   if (/first|learn|start|switch|beginner|why|how do i/.test(q) && /nvda|jaws/.test(q)) {
@@ -107,6 +125,12 @@ function summarise(kind: string, raw: string): string {
     } else if (kind === 'translate') {
       const nvda = (row.nvda ?? []).map((c: any) => `${c.keys} (${c.layout}, ${c.verification})`).join('; ')
       lines.push(`- ${row.keys} in JAWS is "${row.action}". In NVDA: ${nvda || 'no default key in the data'}.`)
+    } else if (kind === 'layered') {
+      const nvda = (row.nvda ?? []).map((c: any) => `${c.keys} (${c.layout}, ${c.verification})`).join('; ')
+      const gap = (row.gaps ?? []).map((g: any) => g.note).join(' ')
+      lines.push(`- ${row.keys} (${row.layout}) in JAWS is "${row.officialName || row.action}" (${row.verification}). In NVDA: ${nvda || gap || 'no default key in the data'}.`)
+    } else if (kind === 'named') {
+      lines.push(`- ${row.officialName || row.action}: ${row.keys} (${row.layout}).`)
     } else if (kind === 'gotchas') {
       lines.push(`- ${row.title}. ${row.workaround}`)
     } else {

@@ -7,6 +7,7 @@ import {Fragment, useCallback, useEffect, useRef, useState, type ReactNode} from
 
 const SUGGESTIONS = [
   'What is the NVDA equivalent of JAWS Insert+F7?',
+  'What does JAWS Insert+Space, then P, then C do, and is there an NVDA equivalent?',
   'Which keys do different jobs in JAWS and NVDA?',
   'Which JAWS commands have no default NVDA equivalent?',
   'How do I read the whole page with NVDA on a laptop?',

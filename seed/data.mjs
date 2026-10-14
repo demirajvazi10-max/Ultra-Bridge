@@ -43,6 +43,20 @@ export const screenReaders = [
 
 export const sources = [
   {
+    id: 'jaws-keymap',
+    title: 'JAWS 2026 default key map (Default.JKM, installed with JAWS)',
+    publisher: 'Freedom Scientific',
+    firstParty: true,
+    url: 'https://www.freedomscientific.com/products/software/jaws/',
+  },
+  {
+    id: 'jaws-help',
+    title: 'JAWS 2026 Help, keystroke tables (JFW.chm, installed with JAWS)',
+    publisher: 'Freedom Scientific',
+    firstParty: true,
+    url: 'https://www.freedomscientific.com/products/software/jaws/',
+  },
+  {
     id: 'fs-keystrokes',
     title: 'JAWS Keystrokes (Freedom Scientific)',
     publisher: 'Freedom Scientific',
@@ -93,7 +107,7 @@ export const sources = [
   },
   {
     id: 'nvda-key-commands',
-    title: 'NVDA Commands Quick Reference',
+    title: 'NVDA 2026.2 Commands Quick Reference',
     publisher: 'NV Access',
     firstParty: true,
     url: 'https://www.nvaccess.org/files/nvda/documentation/keyCommands.html',
@@ -715,8 +729,8 @@ export const actions = [
     category: 'tables',
     description: 'Moves to the cell right, left, above or below inside a table.',
     phrases: ['navigate table', 'next cell', 'move in table', 'table cells'],
-    jaws: [[both, 'Alt+Ctrl+Arrow keys', 'X', ['psu-jaws', 'deque-jaws']]],
-    nvda: [[both, 'Ctrl+Alt+Arrow keys', 'T', ['deque-nvda']]],
+    jaws: [[both, 'Ctrl+Alt+Arrow keys', 'X', ['psu-jaws', 'deque-jaws', 'fs-keystrokes'], 'Each direction is also its own action: next cell, previous cell, cell below and cell above.']],
+    nvda: [[both, 'Ctrl+Alt+Arrow keys', 'X', ['deque-nvda', 'nvda-key-commands'], 'Each direction is also its own action: next cell, previous cell, cell below and cell above.']],
   },
 
   // ---------------------------------------------------------------- SEARCH
@@ -732,7 +746,7 @@ export const actions = [
         'Insert+Ctrl+F',
         'F',
         ['fs-keystrokes'],
-        'The NVDA wiki lists Ctrl+F for the JAWS find dialog, which conflicts with Freedom Scientific.',
+        'In Chrome, Edge and Firefox the JAWS 2026 key maps also give Ctrl+F to a JAWS find on the page, which is why the NVDA wiki lists Ctrl+F.',
       ],
       [L, 'CapsLock+Ctrl+F', 'F', ['fs-keystrokes']],
     ],
@@ -894,11 +908,11 @@ export const concepts = [
     title: 'Blanking the screen for privacy',
     definition: 'Turns the display black while the screen reader keeps working.',
     terms: [
-      ['jaws', 'Screen Shade', ''],
-      ['nvda', 'Screen Curtain', 'NVDA+Ctrl+Escape according to the NVDA wiki.'],
+      ['jaws', 'Screen Shade', 'Insert+Space, then F11 (CapsLock+Space, then F11 on a laptop).'],
+      ['nvda', 'Screen Curtain', 'NVDA+Ctrl+Escape.'],
     ],
-    relatedActions: [],
-    sources: ['nvda-wiki-switching'],
+    relatedActions: ['toggle-screen-curtain'],
+    sources: ['nvda-wiki-switching', 'jaws-keymap', 'nvda-key-commands'],
   },
   {
     id: 'remote-support',
@@ -906,9 +920,9 @@ export const concepts = [
     definition: 'Lets a helper connect to your computer and use it with the screen reader.',
     terms: [
       ['jaws', 'JAWS Tandem', ''],
-      ['nvda', 'Remote Access', 'Built in from NVDA 2025.1 according to the NVDA wiki; older versions used an add-on.'],
+      ['nvda', 'Remote Access', 'Built in from NVDA 2025.1 according to the NVDA wiki; older versions used an add-on. NVDA+Alt+R starts or ends a session.'],
     ],
-    relatedActions: [],
+    relatedActions: ['remote-connection', 'remote-switch-control'],
     sources: ['nvda-wiki-switching'],
   },
   {
@@ -916,10 +930,10 @@ export const concepts = [
     title: 'Bookmarks inside a document',
     definition: 'Saves a position in a page or document so you can return to it.',
     terms: [
-      ['jaws', 'PlaceMarkers', 'Built in.'],
+      ['jaws', 'PlaceMarkers', 'Built in. K and Shift+K move between them on a web page, Ctrl+Windows+K sets a temporary one.'],
       ['nvda', 'Place Markers add-on', 'Not built in. Add-on keys per the wiki: Ctrl+Shift+NVDA+Y saves, NVDA+Y next, Shift+NVDA+Y previous.'],
     ],
-    relatedActions: [],
+    relatedActions: ['next-place-marker', 'set-place-marker', 'list-place-markers'],
     sources: ['nvda-wiki-switching'],
   },
   {
@@ -959,7 +973,7 @@ export const concepts = [
         'Review cursor and review modes',
         'Reads independently of focus in Object, Document or Screen review; Screen review is closest to the JAWS cursor. Cycled with NVDA+Numpad7.',
       ],
-      ['nvda', 'Touch mode', 'Turns on by itself on a touchscreen device; no key needed.'],
+      ['nvda', 'Touch mode', 'Turns on by itself on a touchscreen device. NVDA+Ctrl+Alt+T turns touch support off or back on.'],
     ],
     relatedActions: ['switch-independent-cursor', 'switch-touch-cursor'],
     sources: ['nvda-wiki-switching', 'fs-keystrokes', 'nvda-key-commands'],
@@ -1006,9 +1020,13 @@ export const differences = [
       'next-article',
       'next-embedded-object',
       'next-annotation',
+      'next-place-marker',
+      'next-link',
+      'next-word-from-list',
+      'next-spelling-error',
     ],
     summary:
-      'The letters R, A, Q, S, D and O exist in both screen readers but mean different things. R is region in JAWS and radio button in NVDA. A is radio button in JAWS and annotation in NVDA. Q is main content in JAWS and block quote in NVDA. S is same element in JAWS and separator in NVDA. D is different element in JAWS and landmark in NVDA. O is article in JAWS and embedded object in NVDA.',
+      'The letters R, A, Q, S, D, O, K and W exist in both screen readers but mean different things. R is region in JAWS and radio button in NVDA. A is radio button in JAWS and annotation in NVDA. Q is main content in JAWS and block quote in NVDA. S is same element in JAWS and separator in NVDA (the JAWS separator key is Dash). D is different element in JAWS and landmark in NVDA. O is article in JAWS and embedded object in NVDA. K is place marker in JAWS and link in NVDA. W is the next occurrence of a word from the JAWS word list, and the next spelling error in NVDA.',
     workaround:
       'When you switch screen readers, do not trust your muscle memory for these letters. Use the Elements list or check the key with input help (Insert+1 in JAWS, NVDA+1 in NVDA).',
   },
@@ -1019,7 +1037,7 @@ export const differences = [
     readers: ['jaws', 'nvda'],
     actions: ['next-article'],
     summary:
-      'JAWS uses O and Shift+O to move between articles. The NVDA wiki says article navigation is not assigned by default in NVDA, where O is used for embedded objects.',
+      'JAWS uses O and Shift+O to move between articles. The NVDA 2026.2 Commands Quick Reference has no key for articles, and O is used for embedded objects.',
     workaround: 'In NVDA, assign a gesture to article navigation in the Input gestures dialog if you need it.',
   },
   {
@@ -1055,13 +1073,53 @@ export const differences = [
   },
   {
     id: 'find-conflict',
-    title: 'Sources disagree about the JAWS Find keys',
+    title: 'JAWS Find is Insert+Ctrl+F, and also Ctrl+F in web browsers',
     severity: 'low',
     readers: ['jaws'],
     actions: ['find-text'],
     summary:
-      'Freedom Scientific lists Insert+Ctrl+F for the JAWS Find dialog, while the NVDA wiki lists Ctrl+F. In a web browser Ctrl+F normally opens the browser Find bar.',
-    workaround: 'Use Insert+Ctrl+F for the JAWS dialog and NVDA+Ctrl+F for NVDA.',
+      'Freedom Scientific lists Insert+Ctrl+F for the JAWS Find dialog, while the NVDA wiki lists Ctrl+F. Both are right: the JAWS 2026 key maps for Chrome, Edge and Firefox give Ctrl+F to a JAWS find on the page, and Insert+Ctrl+F works everywhere.',
+    workaround: 'Use Insert+Ctrl+F in JAWS when you are not sure, and NVDA+Ctrl+F in NVDA.',
+  },
+  {
+    id: 'table-home-keys',
+    title: 'Ctrl+Alt+Home and End mean different things in tables',
+    severity: 'medium',
+    readers: ['jaws', 'nvda'],
+    actions: ['first-cell-in-table', 'start-of-row', 'end-of-row', 'top-of-column', 'bottom-of-column'],
+    summary:
+      'Both screen readers move between table cells with Ctrl+Alt and the arrow keys. After that they differ. In JAWS, Ctrl+Alt+Home and Ctrl+Alt+End go to the first and last cell of the whole table, and Ctrl+Alt+Shift with an arrow goes to the edge of the row or column. In NVDA, Ctrl+Alt+Home and Ctrl+Alt+End go to the first and last column of the current row, and Ctrl+Alt+Page Up and Page Down go to the first and last row of the current column.',
+    workaround: 'In NVDA there is no single key for the first cell of the table: use Ctrl+Alt+Page Up, then Ctrl+Alt+Home.',
+  },
+  {
+    id: 'numpad-plus',
+    title: 'Numpad Plus leaves forms mode in JAWS but reads continuously in NVDA',
+    severity: 'medium',
+    readers: ['jaws', 'nvda'],
+    actions: ['switch-to-pc-cursor', 'exit-forms-mode', 'say-all-review'],
+    summary:
+      'In JAWS, Numpad Plus switches back to the PC cursor, which also leaves forms mode. In NVDA, Numpad Plus starts continuous reading from the review cursor.',
+    workaround: 'In NVDA use Escape or NVDA+Space to leave focus mode.',
+  },
+  {
+    id: 'mouse-button-lock',
+    title: 'Shift+Numpad Slash locks the mouse button in NVDA but Shift-clicks in JAWS',
+    severity: 'low',
+    readers: ['jaws', 'nvda'],
+    actions: ['left-button-lock', 'left-click'],
+    summary:
+      'Numpad Slash is a left click in both. In NVDA, Shift+Numpad Slash locks the left button down for dragging. In JAWS that key is a Shift+left click, used to extend a selection, and the lock is Insert+Numpad Slash.',
+    workaround: 'For dragging, use Insert+Numpad Slash in JAWS and Shift+Numpad Slash in NVDA.',
+  },
+  {
+    id: 'ai-image-description',
+    title: 'JAWS describes pictures with AI; NVDA reads only the text in them',
+    severity: 'low',
+    readers: ['jaws', 'nvda'],
+    actions: ['describe-current-item', 'describe-control', 'ocr-current-item'],
+    summary:
+      'JAWS has Picture Smart in the Insert+Space, then P layer, which describes photos, controls, windows and the screen with AI. The NVDA 2026.2 Commands Quick Reference has no image description key. NVDA+R recognizes text in an image with Windows OCR.',
+    workaround: 'In NVDA, use NVDA+R for text in images. For a description of a picture you need another tool.',
   },
   {
     id: 'no-command-search',
@@ -1116,13 +1174,13 @@ export const guides = [
     relatedConcepts: ['browse-mode', 'forms-mode', 'quick-keys'],
     body: `# Your first hour with NVDA if you know JAWS
 
-Good news first. A lot of what you know carries over. Say All is Insert+Down Arrow in both screen readers on the desktop layout. Reading the current line is Insert+Up Arrow in both. Single letter navigation for headings, tables, buttons, form fields, edit fields, checkboxes, combo boxes and graphics uses the same letters: H, T, B, F, E, X, C and G. Stopping speech with Control works the same.
+Good news first. A lot of what you know carries over. Say All is Insert+Down Arrow in both screen readers on the desktop layout. Reading the current line is Insert+Up Arrow in both. Single letter navigation for headings, lists, list items, tables, buttons, form fields, edit fields, checkboxes, combo boxes, graphics, frames, paragraphs and unvisited or visited links uses the same letters: H, L, I, T, B, F, E, X, C, G, M, P, U and V. N skips past links in both. Moving between table cells with Ctrl+Alt and the arrow keys works the same. Stopping speech with Control works the same.
 
 The main change of vocabulary is this. What JAWS calls the virtual cursor, NVDA calls browse mode. What JAWS calls forms mode, NVDA calls focus mode. What JAWS calls quick keys, NVDA calls single letter navigation. What JAWS calls a region, NVDA calls a landmark.
 
 Learn these three keys first. NVDA+N opens the NVDA menu, which is where settings live. NVDA+1 turns on input help, where pressing a key tells you what it does. NVDA+F7 opens the Elements list, which replaces the separate JAWS lists for links, headings and form fields.
 
-Then be careful with the keys that change meaning: Numpad 5 reads a word in NVDA, not a character, and R selects radio buttons instead of regions. See the guide on keys that change meaning for details.
+Then be careful with the keys that change meaning: Numpad 5 reads a word in NVDA, not a character, R selects radio buttons instead of regions, K jumps to links instead of place markers, and Numpad Plus reads continuously instead of leaving forms mode. See the guide on keys that change meaning for details.
 `,
   },
   {
@@ -1146,23 +1204,37 @@ The difference that surprises people is how automatic NVDA can be. There are set
     title: 'Keys that change meaning between JAWS and NVDA',
     audience: 'Anyone switching between the two',
     summary: 'The short list of keys that do a different job in each screen reader.',
-    relatedActions: ['read-character', 'read-word', 'next-landmark', 'next-radio-button', 'next-article', 'next-link', 'jump-to-main-content', 'next-block-quote', 'next-same-element', 'next-separator'],
+    relatedActions: ['read-character', 'read-word', 'next-landmark', 'next-radio-button', 'next-article', 'next-link', 'jump-to-main-content', 'next-block-quote', 'next-same-element', 'next-separator', 'next-place-marker', 'next-word-from-list', 'first-cell-in-table', 'say-all-review'],
     relatedConcepts: ['landmarks', 'quick-keys'],
     body: `# Keys that change meaning between JAWS and NVDA
 
+These keys exist in both screen readers but do a different job. They come from the JAWS 2026 key map and the NVDA 2026.2 Commands Quick Reference.
+
 Numpad 5. In JAWS on the desktop layout, Numpad 5 speaks the current character and Insert+Numpad 5 speaks the current word. In NVDA, Numpad 5 speaks the word at the review cursor and Numpad 2 speaks the character.
 
-R. In JAWS, R jumps to the next region, and radio buttons are on A. In NVDA, R jumps to the next radio button and landmarks are on D.
+Numpad Plus. In JAWS it switches back to the PC cursor, which also leaves forms mode. In NVDA it starts continuous reading from the review cursor. Leave focus mode in NVDA with Escape or NVDA+Space.
 
-O. In JAWS, O jumps between articles. The NVDA wiki reports that article navigation has no default key in NVDA.
+R and A. In JAWS, R jumps to the next region and A to the next radio button. In NVDA, R jumps to the next radio button, A to the next annotation, and landmarks are on D.
 
-Links. JAWS uses Tab for links in browse mode. NVDA uses K for links and keeps Tab for moving keyboard focus.
+D. Different element in JAWS, landmark in NVDA.
 
-Other letters. Q is main content in JAWS and block quote in NVDA. S is same element in JAWS and separator in NVDA. D is different element in JAWS and landmark in NVDA. A is radio button in JAWS and annotation in NVDA.
+S. Same element in JAWS, separator in NVDA. The JAWS key for separators is Dash.
 
-Lists. JAWS has three separate dialogs on Insert+F5, F6 and F7. NVDA has one Elements list on NVDA+F7.
+Q. Main content in JAWS, block quote in NVDA.
 
-Sources sometimes disagree about individual keys. Where the data shows lower confidence, check the key on your own system.
+O. Article in JAWS, embedded object in NVDA. NVDA has no default key for articles.
+
+K. Next place marker in JAWS, next link in NVDA. JAWS moves through links with Tab in browse mode, while Tab in NVDA moves keyboard focus.
+
+W. In JAWS, the next occurrence of a word you picked in the word list. In NVDA, the next spelling error.
+
+Tables. Ctrl+Alt+Home and End go to the first and last cell of the whole table in JAWS, but to the first and last column of the current row in NVDA.
+
+Mouse. Shift+Numpad Slash is a Shift+click in JAWS and locks the left mouse button in NVDA.
+
+Lists. JAWS has separate list dialogs for links, headings, form fields and many more element types. NVDA has one Elements list on NVDA+F7 for links, headings, form fields, buttons and landmarks.
+
+When in doubt, check the key with input help first: Insert+1 in JAWS, NVDA+1 in NVDA.
 `,
   },
   {
@@ -1190,9 +1262,11 @@ Once the list is showing, you can move through it, use the Move to or Activate b
     relatedConcepts: ['screen-blanking', 'remote-support', 'place-markers', 'pronunciation', 'per-app-settings'],
     body: `# Where JAWS features live in NVDA
 
-Screen Shade in JAWS is called Screen Curtain in NVDA. The NVDA wiki lists NVDA+Ctrl+Escape for it.
+Screen Shade in JAWS (Insert+Space, then F11) is called Screen Curtain in NVDA (NVDA+Ctrl+Escape).
 
-JAWS Tandem, the remote support feature, corresponds to Remote Access in NVDA. According to the NVDA wiki it is built into NVDA from version 2025.1. Before that it was an add-on.
+JAWS Tandem, the remote support feature, corresponds to Remote Access in NVDA. According to the NVDA wiki it is built into NVDA from version 2025.1. Before that it was an add-on. NVDA+Alt+R starts or ends a session and NVDA+Alt+Tab switches control between the two computers.
+
+Picture Smart, which describes pictures with AI in the Insert+Space, then P layer, has no equivalent in the NVDA 2026.2 Commands Quick Reference. Convenient OCR in JAWS (Insert+Space, then O) corresponds to Windows OCR in NVDA, NVDA+R.
 
 PlaceMarkers in JAWS are not built into NVDA. There is a Place Markers add-on. The wiki lists Ctrl+Shift+NVDA+Y to save a marker, NVDA+Y to go to the next one and Shift+NVDA+Y to go to the previous one.
 
@@ -1217,6 +1291,8 @@ Some commands are identical in both layouts. Others change. For Say All, JAWS us
 For reading the current line, JAWS uses Insert+Up Arrow or CapsLock+I, and NVDA uses NVDA+Up Arrow or NVDA+L.
 
 Quick navigation letters such as H, T and B are the same in both layouts, because they do not depend on the modifier key.
+
+In JAWS, a command that uses Insert on the desktop layout usually uses CapsLock on the laptop layout, for example Insert+F7 and CapsLock+F7 for the links list. Some laptop keys are different altogether because CapsLock plus a letter is already taken: the JAWS window is Insert+J on the desktop and CapsLock+Ctrl+Shift+J on a laptop, and moving to the next table cell is Alt+Shift+Period on a laptop.
 `,
   },
   {
@@ -1232,7 +1308,7 @@ JAWS gives you three named cursors. The PC cursor is the one you use most of the
 
 NVDA does not have three separate cursors to switch between. The system focus and caret are always active in NVDA, the same as the JAWS PC cursor, and NVDA never turns that off. On top of that, NVDA offers review modes: Object review, Document review and Screen review, cycled with NVDA+Numpad7 (backwards with NVDA+Numpad1). Screen review is the closest match to the JAWS cursor, since it lets you read anything on screen regardless of what has focus. Object navigation, moved with NVDA+Numpad4, 6, 8 and 2, walks through the accessibility tree of buttons, panes and other controls, which is the other half of what the JAWS cursor is used for.
 
-The touch cursor has no separate switch in NVDA. Touch interaction turns on by itself on a touchscreen device, and the same object navigation commands work through touch gestures once it is active.
+The touch cursor has no separate switch in NVDA. Touch interaction turns on by itself on a touchscreen device, NVDA+Ctrl+Alt+T turns it off or back on, and the same object navigation commands work through touch gestures once it is active.
 
 The one habit to unlearn: in JAWS, activating the JAWS cursor disconnects the PC cursor from your typing until you switch back. In NVDA, cycling review modes never disconnects anything, so you can review the screen and keep typing without switching back afterward.
 `,

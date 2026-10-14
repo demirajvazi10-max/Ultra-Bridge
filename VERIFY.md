@@ -9,15 +9,23 @@ Use input help first: Insert+1 in JAWS, NVDA+1 in NVDA. It tells you what a key 
 JAWS: Insert+Tab, Insert+Page Down, Insert+1, Insert+F4, Insert+J, Insert+3, Insert+Z.
 NVDA: N and M in browse mode, NVDA+F7 then Alt+B (Buttons) and Alt+D (Landmarks).
 
+## Settled by the official files (October 2026)
+
+- JAWS Insert+C is Read Word In Context (spell checker and Find and Replace). Reading the clipboard is Insert+Windows+X, confirmed by the key map, the keystroke manual and the help.
+- JAWS Q, D, N, I, U and V, and NVDA Numpad 5, Numpad 2, U and V are now confirmed by the JAWS 2026 key map and the NVDA 2026.2 Quick Reference.
+
 ## Still open
 
-- [ ] JAWS Insert+C: keyboard help says it speaks the misspelled or highlighted word in Spell Checker and Find and Replace. Does it also read the clipboard in a normal window?
+- [ ] JAWS Shift during speech: the only third-party command left. Does Shift pause and resume speech in JAWS 2026?
 
-## Also worth a quick check (single third-party source)
+## Worth a hands-on check (pairings chosen by judgment)
 
-- [ ] JAWS Q jumps to main content and JAWS D goes to a different element.
-- [ ] JAWS N skips links, JAWS I next list item, JAWS U and V unvisited and visited links.
-- [ ] NVDA Numpad 5 reads the word and Numpad 2 reads the character (desktop layout).
-- [ ] NVDA U and V for unvisited and visited links.
+These keys are official, but whether the JAWS and NVDA commands really do the same job was decided by hand in `seed/catalog.mjs`:
+
+- [ ] JAWS Insert+S (screen echo) and NVDA+5 (dynamic content changes).
+- [ ] JAWS Alt+Delete (say active cursor) and NVDA+Numpad Delete (report caret location).
+- [ ] JAWS Insert+Numpad Minus (route JAWS cursor to PC) and NVDA+Numpad Minus (navigator to focus).
+- [ ] JAWS Insert+Space, then O, then C (OCR control) and NVDA+R (Windows OCR of the navigator object).
+- [ ] JAWS Insert+Escape (refresh screen) and NVDA+F5 (refresh browse mode document).
 
 Run `node seed/print-unverified.mjs` for the current list.
